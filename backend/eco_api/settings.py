@@ -72,18 +72,11 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'eco_api.wsgi.application'
 
-# Database
+# Database - Using SQLite as requested
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
-    } if DEBUG else {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': config('DB_NAME', default='ecomsme'),
-        'USER': config('DB_USER', default='postgres'),
-        'PASSWORD': config('DB_PASSWORD', default=''),
-        'HOST': config('DB_HOST', default='localhost'),
-        'PORT': config('DB_PORT', default='5432'),
     }
 }
 
@@ -214,4 +207,4 @@ LOGGING = {
 }
 
 # Create logs directory if it doesn't exist
-os.makedirs(os.path.join(BASE_DIR, 'logs'), exist_ok=True) 
+os.makedirs(os.path.join(BASE_DIR, 'logs'), exist_ok=True)

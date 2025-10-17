@@ -7,46 +7,64 @@ import AISuggestionsPage from './pages/AISuggestionsPage';
 import WhatIfSimulatorPage from './pages/WhatIfSimulatorPage';
 import SettingsPage from './pages/SettingsPage';
 import ApiTest from './components/ApiTest';
+// Removed LoginPage and SignupPage imports as they're no longer needed
+
+// Simple wrapper component that always allows access
+const DirectAccessRoute = ({ children }) => {
+  return children;
+};
 
 function App() {
   return (
     <div className="App">
       <Routes>
-        {/* Direct dashboard access - no authentication required */}
+        {/* All routes are now directly accessible without login */}
         <Route path="/" element={
-          <Layout>
-            <DashboardPage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <DashboardPage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/dashboard" element={
-          <Layout>
-            <DashboardPage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <DashboardPage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/carbon-score" element={
-          <Layout>
-            <CarbonScorePage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <CarbonScorePage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/ai-suggestions" element={
-          <Layout>
-            <AISuggestionsPage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <AISuggestionsPage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/what-if" element={
-          <Layout>
-            <WhatIfSimulatorPage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <WhatIfSimulatorPage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/settings" element={
-          <Layout>
-            <SettingsPage />
-          </Layout>
+          <DirectAccessRoute>
+            <Layout>
+              <SettingsPage />
+            </Layout>
+          </DirectAccessRoute>
         } />
         
         <Route path="/api-test" element={<ApiTest />} />
@@ -58,4 +76,4 @@ function App() {
   );
 }
 
-export default App; 
+export default App;

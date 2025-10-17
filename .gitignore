@@ -1,1 +1,56 @@
 node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.env.*
+*.log
+logs/
+
+# Django artifacts
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+backend/static/
+
+# Virtual environments
+venv/
+backend/venv/
+.env/
+
+# Node / React
+frontend/node_modules/
+frontend/.env
+frontend/.env.*
+frontend/build/
+frontend/.cache/
+
+# Coverage / testing
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+**/.docker/
+**/docker-data/
+
+# Misc
+*.bak
+*.tmp
+*.temp
+*.orig

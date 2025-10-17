@@ -67,14 +67,14 @@ export const authAPI = {
   login: async (credentials) => {
     try {
       console.log('Attempting login with credentials:', { username: credentials.username });
-      const response = await api.post('/auth/login/', credentials);
+      const response = await api.post('/auth/token/', credentials);
       console.log('Login response:', response.data);
       // Transform the response to match expected format
       return {
-        user: response.data.user,
+        user: { username: credentials.username },
         tokens: {
-          access: response.data.tokens.access,
-          refresh: response.data.tokens.refresh
+          access: response.data.access,
+          refresh: response.data.refresh
         }
       };
     } catch (error) {
@@ -130,6 +130,9 @@ export const recommendationsAPI = {
   getByCategory: (category) => api.get(`/recommendations/${category}/`).then(res => res.data),
   markAsImplemented: (id) => api.post(`/recommendations/${id}/implement/`).then(res => res.data),
   getPriority: () => api.get('/recommendations/priority/').then(res => res.data),
+  analyzePDF: (formData) => api.post('/recommendations/analyze-pdf/', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }).then(res => res.data),
 };
 
 // Simulations API
@@ -140,4 +143,4 @@ export const simulationsAPI = {
   getHistory: () => api.get('/simulations/history/').then(res => res.data),
 };
 
-export default api; 
+export default api;

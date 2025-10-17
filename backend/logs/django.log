@@ -250,3 +250,118 @@ INFO 2025-10-03 10:49:42,509 autoreload 21360 24316 C:\Users\yugan\OneDrive\Desk
 INFO 2025-10-03 10:50:03,035 autoreload 4592 9104 Watching for file changes with StatReloader
 INFO 2025-10-03 10:51:15,192 autoreload 4592 9104 C:\Users\yugan\OneDrive\Desktop\project1\backend\invoices\views.py changed, reloading.
 INFO 2025-10-03 10:51:21,620 autoreload 22656 19200 Watching for file changes with StatReloader
+INFO 2025-10-04 07:54:06,710 autoreload 33564 1372 Watching for file changes with StatReloader
+INFO 2025-10-04 08:34:59,841 autoreload 15496 16644 Watching for file changes with StatReloader
+WARNING 2025-10-04 08:36:31,579 log 15496 8048 Not Found: /favicon.ico
+WARNING 2025-10-04 08:36:40,312 log 15496 4952 Not Found: /@vite/client
+WARNING 2025-10-04 08:37:07,227 log 15496 20732 Not Found: /@vite/client
+INFO 2025-10-04 10:31:06,304 autoreload 24140 22284 Watching for file changes with StatReloader
+WARNING 2025-10-04 10:32:02,683 log 24140 8232 Not Found: /favicon.ico
+WARNING 2025-10-04 10:32:02,999 log 24140 452 Not Found: /manifest.json
+WARNING 2025-10-04 10:32:17,254 log 24140 16632 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-04 10:32:41,477 log 24140 16632 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-04 10:33:25,298 log 24140 16632 Unauthorized: /api/recommendations/analyze-pdf/
+INFO 2025-10-04 10:50:20,687 autoreload 17960 16280 Watching for file changes with StatReloader
+WARNING 2025-10-04 10:51:49,761 log 17960 22260 Not Found: /favicon.ico
+WARNING 2025-10-04 10:51:50,070 log 17960 21364 Not Found: /manifest.json
+WARNING 2025-10-04 10:58:16,802 log 17960 16448 Not Found: /manifest.json
+WARNING 2025-10-04 10:58:23,101 log 17960 15064 Bad Request: /api/auth/login/
+INFO 2025-10-04 10:59:14,838 autoreload 17960 16280 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-10-04 10:59:16,974 autoreload 14736 10084 Watching for file changes with StatReloader
+WARNING 2025-10-04 10:59:37,818 log 14736 17184 Not Found: /manifest.json
+WARNING 2025-10-04 10:59:53,175 log 14736 5412 Bad Request: /api/auth/login/
+WARNING 2025-10-04 11:03:05,953 log 14736 18108 Not Found: /main.edf29781d27e5426a756.hot-update.json
+WARNING 2025-10-04 11:03:05,983 log 14736 12840 Not Found: /main.edf29781d27e5426a756.hot-update.json
+WARNING 2025-10-04 11:03:06,004 log 14736 1240 Not Found: /main.edf29781d27e5426a756.hot-update.json
+WARNING 2025-10-04 11:03:06,472 log 14736 23064 Not Found: /manifest.json
+WARNING 2025-10-04 11:03:06,513 log 14736 17672 Not Found: /manifest.json
+WARNING 2025-10-04 11:03:06,531 log 14736 23224 Not Found: /manifest.json
+WARNING 2025-10-04 11:03:06,543 log 14736 14916 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:29,659 log 14736 13476 Not Found: /main.597421b96440ff1becd0.hot-update.json
+WARNING 2025-10-04 11:09:29,688 log 14736 12428 Not Found: /main.597421b96440ff1becd0.hot-update.json
+WARNING 2025-10-04 11:09:29,710 log 14736 11724 Not Found: /main.597421b96440ff1becd0.hot-update.json
+WARNING 2025-10-04 11:09:30,196 log 14736 13916 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:30,285 log 14736 13376 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:30,304 log 14736 7304 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:30,318 log 14736 15688 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:30,994 log 14736 15844 Not Found: /main.597421b96440ff1becd0.hot-update.json
+WARNING 2025-10-04 11:09:31,434 log 14736 19628 Not Found: /manifest.json
+WARNING 2025-10-04 11:09:53,124 log 14736 432 Not Found: /manifest.json
+WARNING 2025-10-04 11:10:46,598 log 14736 18552 Not Found: /favicon.ico
+WARNING 2025-10-04 11:10:46,927 log 14736 22648 Not Found: /manifest.json
+WARNING 2025-10-04 11:11:11,508 log 14736 20140 Bad Request: /api/auth/register/
+WARNING 2025-10-04 11:11:38,599 log 14736 20140 Bad Request: /api/auth/register/
+WARNING 2025-10-04 11:11:49,095 log 14736 20140 Bad Request: /api/auth/login/
+WARNING 2025-10-04 11:12:35,152 log 14736 20140 Bad Request: /api/auth/register/
+WARNING 2025-10-04 11:14:24,041 log 14736 18868 Not Found: /manifest.json
+WARNING 2025-10-04 11:14:42,397 log 14736 20140 Bad Request: /api/auth/register/
+WARNING 2025-10-04 11:18:17,173 log 14736 9608 Not Found: /favicon.ico
+WARNING 2025-10-04 11:18:17,205 log 14736 24104 Not Found: /favicon.ico
+WARNING 2025-10-04 11:18:17,449 log 14736 4860 Not Found: /manifest.json
+WARNING 2025-10-04 11:20:08,772 log 14736 18740 Not Found: /favicon.ico
+WARNING 2025-10-04 11:20:08,785 log 14736 15340 Not Found: /favicon.ico
+WARNING 2025-10-04 11:20:09,068 log 14736 11212 Not Found: /manifest.json
+WARNING 2025-10-04 11:20:29,274 log 14736 2928 Not Found: /favicon.ico
+WARNING 2025-10-04 11:20:29,307 log 14736 14992 Not Found: /favicon.ico
+WARNING 2025-10-04 11:20:29,552 log 14736 22856 Not Found: /manifest.json
+WARNING 2025-10-04 11:23:20,892 log 14736 5304 Not Found: /favicon.ico
+WARNING 2025-10-04 11:23:20,911 log 14736 10656 Not Found: /favicon.ico
+WARNING 2025-10-04 11:23:21,179 log 14736 23796 Not Found: /manifest.json
+INFO 2025-10-06 17:40:39,618 autoreload 23840 11384 Watching for file changes with StatReloader
+INFO 2025-10-06 17:41:46,801 autoreload 15204 21776 Watching for file changes with StatReloader
+WARNING 2025-10-06 17:42:10,216 log 15204 18520 Not Found: /favicon.ico
+WARNING 2025-10-06 17:42:14,851 log 15204 18980 Not Found: /favicon.ico
+WARNING 2025-10-06 17:42:20,009 log 15204 20124 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-06 17:42:46,210 log 15204 6352 Not Found: /manifest.json
+WARNING 2025-10-06 17:42:53,285 log 15204 5780 Unauthorized: /api/recommendations/analyze-pdf/
+INFO 2025-10-16 15:46:50,072 autoreload 22668 20960 Watching for file changes with StatReloader
+WARNING 2025-10-16 15:47:40,659 log 22668 22196 Not Found: /favicon.ico
+WARNING 2025-10-16 15:47:54,140 log 22668 4476 Not Found: /favicon.ico
+WARNING 2025-10-16 15:47:54,469 log 22668 11280 Not Found: /manifest.json
+WARNING 2025-10-16 15:48:05,758 log 22668 17360 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-16 15:53:41,921 log 22668 5724 Not Found: /manifest.json
+WARNING 2025-10-16 15:53:53,174 log 22668 16480 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-16 15:54:49,295 log 22668 20856 Not Found: /@vite/client
+WARNING 2025-10-16 15:55:19,820 log 22668 24260 Unauthorized: /api/recommendations/analyze-pdf/
+WARNING 2025-10-16 15:57:05,260 log 22668 7268 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:22,859 log 22668 3688 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:32,512 log 22668 8792 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:32,654 log 22668 22416 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:33,354 log 22668 22160 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:33,968 log 22668 18144 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:36,883 log 22668 24532 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:40,303 log 22668 21528 Not Found: /@vite/client
+WARNING 2025-10-16 15:57:43,501 log 22668 2072 Not Found: /@vite/client
+WARNING 2025-10-16 15:58:17,446 log 22668 22576 Not Found: /@vite/client
+INFO 2025-10-16 15:59:22,454 autoreload 22668 20960 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-10-16 15:59:24,868 autoreload 23352 21644 Watching for file changes with StatReloader
+WARNING 2025-10-16 15:59:36,186 log 23352 2792 Not Found: /@vite/client
+WARNING 2025-10-16 16:00:35,286 log 23352 432 Not Found: /manifest.json
+WARNING 2025-10-16 16:02:51,347 log 23352 24096 Not Found: /manifest.json
+WARNING 2025-10-16 16:03:58,425 log 23352 21760 Not Found: /manifest.json
+WARNING 2025-10-16 16:14:15,445 log 23352 20972 Not Found: /manifest.json
+WARNING 2025-10-16 16:22:04,618 log 23352 23608 Not Found: /manifest.json
+WARNING 2025-10-16 16:26:03,965 log 23352 24220 Not Found: /@vite/client
+WARNING 2025-10-16 16:26:07,368 log 23352 18104 Not Found: /@vite/client
+WARNING 2025-10-16 16:26:45,253 log 23352 13936 Not Found: /manifest.json
+INFO 2025-10-16 16:27:35,868 autoreload 10056 18516 Watching for file changes with StatReloader
+WARNING 2025-10-16 16:27:51,715 log 10056 10756 Not Found: /main.3e1c24875f27f3af4685.hot-update.json
+WARNING 2025-10-16 16:27:52,576 log 10056 16684 Not Found: /manifest.json
+WARNING 2025-10-16 16:27:52,610 log 10056 12592 Not Found: /manifest.json
+WARNING 2025-10-16 16:28:00,065 log 10056 2308 Not Found: /@vite/client
+WARNING 2025-10-16 16:29:31,095 log 10056 7324 Not Found: /@vite/client
+INFO 2025-10-17 11:48:05,131 autoreload 7320 26080 Watching for file changes with StatReloader
+WARNING 2025-10-17 11:49:04,376 log 7320 17480 Not Found: /favicon.ico
+WARNING 2025-10-17 11:49:04,641 log 7320 20588 Not Found: /manifest.json
+INFO 2025-10-17 11:53:54,557 autoreload 26352 20556 Watching for file changes with StatReloader
+WARNING 2025-10-17 11:54:21,196 log 7320 18108 Not Found: /favicon.ico
+WARNING 2025-10-17 11:54:57,635 log 7320 26156 Not Found: /favicon.ico
+WARNING 2025-10-17 11:54:58,137 log 7320 19420 Not Found: /manifest.json
+INFO 2025-10-17 12:03:22,760 autoreload 17512 13112 Watching for file changes with StatReloader
+WARNING 2025-10-17 12:04:03,324 log 17512 20648 Not Found: /favicon.ico
+WARNING 2025-10-17 12:04:03,914 log 17512 24660 Not Found: /manifest.json
+WARNING 2025-10-17 12:05:21,408 log 17512 24360 Not Found: /manifest.json
+WARNING 2025-10-17 12:13:43,161 log 17512 15260 Not Found: /manifest.json
+INFO 2025-10-17 21:49:02,114 autoreload 14180 6592 Watching for file changes with StatReloader
+WARNING 2025-10-17 21:50:15,419 log 14180 22624 Not Found: /favicon.ico
+WARNING 2025-10-17 21:50:15,991 log 14180 18516 Not Found: /manifest.json
