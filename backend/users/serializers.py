@@ -2,6 +2,9 @@ from rest_framework import serializers
 from django.contrib.auth import authenticate
 from django.contrib.auth.password_validation import validate_password
 from .models import User, CompanyProfile
+from .models import UserSettings, SettingsAudit
+import datetime
+from django.utils import timezone
 
 
 class UserRegistrationSerializer(serializers.ModelSerializer):
@@ -108,3 +111,59 @@ class PasswordChangeSerializer(serializers.Serializer):
         if not user.check_password(value):
             raise serializers.ValidationError('Old password is incorrect')
         return value 
+
+
+class SettingsSerializer(serializers.Serializer):
+    """Serializer for user settings payload with server-side validation."""
+
+    preferences = serializers.DictField(child=serializers.CharField(), required=False)
+    units = serializers.DictField(child=serializers.CharField(), required=False)
+    machineDefaults = serializers.DictField(required=False)
+    behavior = serializers.DictField(required=False)
+
+    def validate(self, attrs):
+        # Basic structural validation
+        md = attrs.get('machineDefaults') or {}
+        # powerRating_kW > 0 if present
+        pr = md.get('powerRating_kW')
+        if pr is not None:
+            try:
+                prv = float(pr)
+                if prv <= 0:
+                    raise serializers.ValidationError({'machineDefaults': {'powerRating_kW': 'Must be > 0'}})
+            except ValueError:
+                raise serializers.ValidationError({'machineDefaults': {'powerRating_kW': 'Must be a number'}})
+
+        # efficiency_pct 0-100
+        eff = md.get('efficiency_pct')
+        if eff is not None:
+            try:
+                ev = float(eff)
+                if ev < 0 or ev > 100:
+                    raise serializers.ValidationError({'machineDefaults': {'efficiency_pct': 'Must be between 0 and 100'}})
+            except ValueError:
+                raise serializers.ValidationError({'machineDefaults': {'efficiency_pct': 'Must be a number'}})
+
+        # runtime_hours integer >= 0
+        rt = md.get('runtime_hours')
+        if rt is not None:
+            try:
+                rtv = int(rt)
+                if rtv < 0:
+                    raise serializers.ValidationError({'machineDefaults': {'runtime_hours': 'Must be >= 0'}})
+            except ValueError:
+                raise serializers.ValidationError({'machineDefaults': {'runtime_hours': 'Must be integer'}})
+
+        # units.system must be metric or imperial
+        units = attrs.get('units') or {}
+        if 'system' in units:
+            if units['system'] not in ('metric', 'imperial'):
+                raise serializers.ValidationError({'units': {'system': 'Must be "metric" or "imperial"'}})
+
+        return attrs
+
+
+class SettingsAuditSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = SettingsAudit
+        fields = ['id', 'user', 'diff_json', 'changed_by', 'changed_at']

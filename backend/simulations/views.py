@@ -11,6 +11,9 @@ from .serializers import (
     SimulationResultSerializer,
     CreateSimulationSerializer
 )
+from recommendations.pdf_analyzer import PDFAnalyzer
+from rest_framework import permissions
+from decimal import Decimal
 
 
 class SimulationListView(generics.ListCreateAPIView):
@@ -227,3 +230,102 @@ class SimulationTemplatesView(APIView):
         ]
         
         return Response(templates, status=status.HTTP_200_OK) 
+
+
+class SimulateView(APIView):
+    """Simple stateless simulation endpoint.
+
+    Accepts JSON with machine parameters and returns recalculated carbon
+    footprint using the same formulae as the project's PDF analyzer.
+    This endpoint is intentionally lightweight so it can be used for
+    interactive UI previews without persisting simulations.
+    """
+    permission_classes = [permissions.AllowAny]
+
+    def post(self, request):
+        # Expected fields (all numeric where applicable):
+        # power_rating (kW), runtime_hours, efficiency_percent (0-100),
+        # water_liters, fuel_type ("Electricity"|"Diesel"|"Gas"), load_percent (0-100)
+        data = request.data or {}
+
+        # Build specs dict compatible with PDFAnalyzer.calculate_carbon_footprint
+        specs = {}
+        try:
+            if 'power_rating' in data and data['power_rating'] not in [None, '']:
+                specs['power_rating'] = Decimal(str(data.get('power_rating', '0')))
+            if 'runtime_hours' in data and data['runtime_hours'] not in [None, '']:
+                specs['runtime_hours'] = Decimal(str(data.get('runtime_hours', '0')))
+            if 'weight' in data and data['weight'] not in [None, '']:
+                specs['weight'] = Decimal(str(data.get('weight')))
+            if 'water_liters' in data and data['water_liters'] not in [None, '']:
+                specs['water_usage'] = Decimal(str(data.get('water_liters', '0')))
+
+            # Apply load and efficiency adjustments to energy calculation later
+            load_pct = Decimal(str(data.get('load_percent', 100)))
+            efficiency_pct = Decimal(str(data.get('efficiency_percent', 100)))
+            # Guard against zero efficiency
+            if efficiency_pct <= 0:
+                efficiency_pct = Decimal('100')
+
+            # Use PDFAnalyzer logic but incorporate load & efficiency
+            analyzer = PDFAnalyzer()
+
+            # Calculate base footprint (without modifications) if provided
+            base_footprint = None
+            if 'base' in data and isinstance(data['base'], dict):
+                # Allow callers to pass a precomputed base footprint
+                base_footprint = data['base']
+
+            # Compute energy consumption with load and efficiency adjustments
+            simulated_specs = specs.copy()
+            if 'power_rating' in specs and 'runtime_hours' in specs:
+                # energy = power * runtime * (load/100) / (efficiency/100)
+                power = specs['power_rating']
+                runtime = specs['runtime_hours']
+                energy_kwh = power * runtime * (load_pct / Decimal('100')) / (efficiency_pct / Decimal('100'))
+                # We temporarily inject a derived field to allow PDFAnalyzer to compute
+                simulated_specs['energy_consumption_derived_kwh'] = energy_kwh
+
+                # PDFAnalyzer expects power_rating*runtime; we keep that as-is for backward compatibility
+                # but the derived energy above will be used to compute the final energy footprint if present.
+
+            # Calculate footprint using analyzer
+            footprint = analyzer.calculate_carbon_footprint(specs)
+
+            # If we computed a derived energy_kwh, override the energy part
+            if 'energy_consumption_derived_kwh' in simulated_specs:
+                derived = simulated_specs['energy_consumption_derived_kwh']
+                footprint['energy'] = (derived * analyzer.carbon_factors['energy'])
+                # Recompute total
+                footprint['total'] = sum(v for k, v in footprint.items() if k != 'total')
+
+            # Build simulated footprint applying requested percent changes (if any)
+            # The client may request direct modifications like reduce_runtime_pct, increase_efficiency_pct
+            # For this endpoint we use the provided specs as the simulated scenario.
+
+            # Generate suggestions using analyzer
+            suggestions = analyzer.generate_eco_suggestions(specs, footprint)
+
+            # Prepare response structure
+            response = {
+                'input_parameters': data,
+                'simulated_specifications': {k: (float(v) if isinstance(v, Decimal) else v) for k, v in specs.items()},
+                'simulated_footprint': {k: float(v) for k, v in footprint.items()},
+                'suggestions': suggestions,
+            }
+
+            # If a base footprint was provided, compute deltas
+            if base_footprint:
+                try:
+                    base_total = Decimal(str(base_footprint.get('total', 0)))
+                    sim_total = Decimal(str(response['simulated_footprint'].get('total', 0)))
+                    delta = (sim_total - base_total)
+                    pct = (delta / base_total * Decimal('100')) if base_total != 0 else None
+                    response['delta'] = {'absolute_kgco2e': float(delta), 'percent': float(pct) if pct is not None else None}
+                except Exception:
+                    response['delta'] = None
+
+            return Response(response, status=status.HTTP_200_OK)
+
+        except Exception as e:
+            return Response({'error': str(e)}, status=status.HTTP_400_BAD_REQUEST)

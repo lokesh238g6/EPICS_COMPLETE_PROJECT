@@ -1,83 +1,84 @@
-import { useState, useEffect, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+// Clean implementation of auth hook (mock backend)
+import { useEffect } from 'react';
+import { useAuthStore } from '../store/authStore';
 import { authAPI } from '../services/api';
-import sessionManager from '../utils/sessionManager';
 
 export const useAuth = () => {
-  // Set default user to simulate being logged in
-  const defaultUser = { username: 'default_user', id: 'default_user_id' };
-  const [user, setUser] = useState(defaultUser);
-  const [loading, setLoading] = useState(false); // Set loading to false by default
-  const [error, setError] = useState(null);
-  const [loginInProgress, setLoginInProgress] = useState(false);
-  const navigate = useNavigate();
+  const { user, loading, setUser, setLoading, logout: storeLogout } = useAuthStore();
 
-  // Always return authenticated
-  const isAuthenticated = true;
-
-  // Clear all authentication data - now just resets to default user
-  const clearAuth = useCallback(() => {
-    sessionManager.clearSession();
-    setUser(defaultUser);
-    setError(null);
-  }, []);
-
-  // Auto-authenticate without checking backend
-  const checkAuthStatus = useCallback(() => {
-    // Always set the default user and consider authenticated
-    setUser(defaultUser);
-    setLoading(false);
-  }, []);
-
-  // Initialize auth state - auto-authenticate
   useEffect(() => {
-    // Auto-authenticate with default user
-    setUser(defaultUser);
-    sessionManager.startSession(defaultUser.id);
-    setLoading(false);
-  }, []);
+    let mounted = true;
+    (async () => {
+      try {
+        setLoading(true);
+        const profile = await authAPI.getProfile();
+        if (mounted && profile) setUser(profile);
+      } catch (e) {
+        // ignore errors (not authenticated)
+      } finally {
+        if (mounted) setLoading(false);
+      }
+    })();
+    return () => { mounted = false; };
+  }, [setLoading, setUser]);
 
-  // Simplified login function - auto-authenticates
   const login = async (credentials) => {
-    // No need to actually login, just return success
-    return { success: true };
+    setLoading(true);
+    try {
+      const result = await authAPI.login(credentials);
+      // Backend expected to return tokens and user
+      if (result.tokens) {
+        try {
+          sessionStorage.setItem('access_token', result.tokens.access);
+          sessionStorage.setItem('refresh_token', result.tokens.refresh);
+        } catch (e) {}
+      }
+      if (result.user) setUser(result.user);
+      return { success: true, data: result };
+    } catch (e) {
+      return { success: false, error: e };
+    } finally {
+      setLoading(false);
+    }
   };
 
-  // Simplified logout function - just resets to default user
+  const register = async (payload) => {
+    setLoading(true);
+    try {
+      const result = await authAPI.register(payload);
+      if (result.tokens) {
+        try {
+          sessionStorage.setItem('access_token', result.tokens.access);
+          sessionStorage.setItem('refresh_token', result.tokens.refresh);
+        } catch (e) {}
+      }
+      if (result.user) setUser(result.user);
+      return { success: true, data: result };
+    } catch (e) {
+      return { success: false, error: e };
+    } finally {
+      setLoading(false);
+    }
+  };
+
   const logout = async () => {
-    // No need to call backend, just reset to default user
-    clearAuth();
-    // Redirect to dashboard instead of login
-    navigate('/dashboard', { replace: true });
+    try {
+      const refresh = sessionStorage.getItem('refresh_token');
+      if (refresh) await authAPI.logout({ refresh });
+    } catch (e) {
+      // ignore
+    }
+    try { sessionStorage.removeItem('access_token'); sessionStorage.removeItem('refresh_token'); sessionStorage.removeItem('user'); } catch (e) {}
+    storeLogout();
   };
-
-  // Simplified refresh token function - always returns success
-  const refreshToken = useCallback(async () => {
-    return true;
-  }, []);
-
-  // Simplified force logout - redirects to dashboard
-  const forceLogout = useCallback(() => {
-    clearAuth();
-    navigate('/dashboard', { replace: true });
-  }, [clearAuth, navigate]);
-
-  // Get session info for debugging
-  const getSessionInfo = useCallback(() => {
-    return sessionManager.getSessionInfo();
-  }, []);
 
   return {
     user,
     loading,
-    error,
-    isAuthenticated,
+    isAuthenticated: !!user,
     login,
+    register,
     logout,
-    refreshToken,
-    forceLogout,
-    checkAuthStatus,
-    clearAuth,
-    getSessionInfo
   };
 };
+ 

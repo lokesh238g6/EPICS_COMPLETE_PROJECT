@@ -104,10 +104,58 @@ class InvoiceProcessor:
     def extract_text_from_file(self, file_path: str) -> str:
         """Extract text from uploaded file (PDF, image, etc.)."""
         try:
-            # For now, assume text is already extracted
-            # In production, implement OCR and PDF processing
-            with open(file_path, 'r', encoding='utf-8') as f:
-                return f.read()
+            import os
+            from pathlib import Path
+            
+            file_extension = Path(file_path).suffix.lower()
+            logger.info(f"Processing file with extension: {file_extension}")
+            
+            # Handle PDF files
+            if file_extension == '.pdf':
+                try:
+                    import PyPDF2
+                    with open(file_path, 'rb') as f:
+                        pdf_reader = PyPDF2.PdfReader(f)
+                        text = ''
+                        for page in pdf_reader.pages:
+                            text += page.extract_text()
+                        logger.info(f"Extracted {len(text)} characters from PDF")
+                        return text
+                except ImportError:
+                    logger.warning("PyPDF2 not installed, trying alternate method")
+                except Exception as e:
+                    logger.error(f"Error extracting PDF: {e}")
+            
+            # Handle image files (PNG, JPG, etc.)
+            if file_extension in ['.png', '.jpg', '.jpeg', '.tiff', '.bmp']:
+                logger.info("Image file detected - OCR not implemented, rejecting")
+                return ""  # OCR not implemented, return empty to trigger rejection
+            
+            # Handle text files
+            if file_extension in ['.txt', '.csv', '.json']:
+                try:
+                    with open(file_path, 'r', encoding='utf-8') as f:
+                        text = f.read()
+                        logger.info(f"Extracted {len(text)} characters from text file")
+                        return text
+                except UnicodeDecodeError:
+                    # Try with different encoding
+                    try:
+                        with open(file_path, 'r', encoding='latin-1') as f:
+                            return f.read()
+                    except Exception as e:
+                        logger.error(f"Error reading text file: {e}")
+                        return ""
+            
+            # For other file types, try reading as text (might fail)
+            logger.warning(f"Unsupported file type: {file_extension}")
+            try:
+                with open(file_path, 'r', encoding='utf-8', errors='ignore') as f:
+                    return f.read()
+            except Exception as e:
+                logger.error(f"Error extracting text from file: {e}")
+                return ""
+                
         except Exception as e:
             logger.error(f"Error extracting text from file: {e}")
             return ""
@@ -252,6 +300,37 @@ class InvoiceProcessor:
         
         return impact
     
+    def is_relevant_document(self, text: str) -> bool:
+        """Check if the document contains relevant invoice/machine data."""
+        if not text or len(text.strip()) < 10:
+            logger.info("Document rejected: too short or empty")
+            return False
+        
+        text_lower = text.lower()
+        
+        # Define MUST-HAVE keywords (at least one from each category)
+        invoice_keywords = ['invoice', 'bill', 'receipt', 'purchase order', 'po#']
+        machine_keywords = ['machine', 'equipment', 'motor', 'pump', 'generator', 'specification', 'model', 'serial']
+        material_keywords = ['material', 'product', 'item', 'quantity', 'kg', 'units']
+        price_keywords = ['price', 'cost', 'amount', 'total', '$', 'usd', 'inr', 'rupees']
+        
+        # Check if document has at least one keyword from invoice OR machine category
+        has_invoice = any(keyword in text_lower for keyword in invoice_keywords)
+        has_machine = any(keyword in text_lower for keyword in machine_keywords)
+        has_material = any(keyword in text_lower for keyword in material_keywords)
+        has_price = any(keyword in text_lower for keyword in price_keywords)
+        
+        # Document is relevant if it has:
+        # (invoice keywords AND material/price keywords) OR (machine keywords AND material keywords)
+        is_relevant = (has_invoice and (has_material or has_price)) or (has_machine and has_material)
+        
+        if not is_relevant:
+            logger.info(f"Document rejected - Invoice:{has_invoice}, Machine:{has_machine}, Material:{has_material}, Price:{has_price}")
+        else:
+            logger.info("Document accepted as relevant")
+            
+        return is_relevant
+    
     def process_invoice(self, file_path: str) -> Dict:
         """Main method to process an invoice and extract all relevant data."""
         try:
@@ -259,6 +338,21 @@ class InvoiceProcessor:
             text = self.extract_text_from_file(file_path)
             if not text:
                 raise ValueError("Could not extract text from file")
+            
+            # Check if document is relevant
+            if not self.is_relevant_document(text):
+                return {
+                    'processing_status': 'invalid',
+                    'error': 'Document does not contain relevant invoice or machine data',
+                    'metadata': {},
+                    'items': [],
+                    'environmental_impact': {
+                        'total_carbon_footprint_kg': 0,
+                        'total_water_footprint_l': 0,
+                        'total_energy_footprint_kwh': 0,
+                        'sustainability_score': 0,
+                    }
+                }
             
             # Extract metadata
             metadata = self.extract_invoice_metadata(text)

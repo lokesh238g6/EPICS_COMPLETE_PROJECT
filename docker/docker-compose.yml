@@ -5,7 +5,7 @@ services:
   db:
     image: postgres:15
     environment:
-      POSTGRES_DB: ecomsme
+      POSTGRES_DB: ecopulse
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
     volumes:
@@ -39,7 +39,7 @@ services:
     environment:
       - DEBUG=False
       - SECRET_KEY=your-secret-key-change-in-production
-      - DB_NAME=ecomsme
+      - DB_NAME=ecopulse
       - DB_USER=postgres
       - DB_PASSWORD=postgres
       - DB_HOST=db
@@ -69,7 +69,7 @@ services:
     environment:
       - DEBUG=False
       - SECRET_KEY=your-secret-key-change-in-production
-      - DB_NAME=ecomsme
+      - DB_NAME=ecopulse
       - DB_USER=postgres
       - DB_PASSWORD=postgres
       - DB_HOST=db
@@ -92,7 +92,7 @@ services:
     environment:
       - DEBUG=False
       - SECRET_KEY=your-secret-key-change-in-production
-      - DB_NAME=ecomsme
+      - DB_NAME=ecopulse
       - DB_USER=postgres
       - DB_PASSWORD=postgres
       - DB_HOST=db

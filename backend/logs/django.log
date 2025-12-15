@@ -365,3 +365,928 @@ WARNING 2025-10-17 12:13:43,161 log 17512 15260 Not Found: /manifest.json
 INFO 2025-10-17 21:49:02,114 autoreload 14180 6592 Watching for file changes with StatReloader
 WARNING 2025-10-17 21:50:15,419 log 14180 22624 Not Found: /favicon.ico
 WARNING 2025-10-17 21:50:15,991 log 14180 18516 Not Found: /manifest.json
+WARNING 2025-10-17 22:08:21,772 log 14180 13996 Not Found: /manifest.json
+WARNING 2025-10-17 22:09:55,343 log 14180 5284 Not Found: /manifest.json
+WARNING 2025-10-17 22:11:44,516 log 14180 18156 Not Found: /manifest.json
+WARNING 2025-10-17 22:14:05,645 log 14180 25620 Not Found: /manifest.json
+WARNING 2025-10-17 22:16:31,555 log 14180 17832 Not Found: /manifest.json
+WARNING 2025-10-17 22:19:51,033 log 14180 21788 Not Found: /manifest.json
+WARNING 2025-10-17 22:21:52,871 log 14180 23544 Not Found: /manifest.json
+WARNING 2025-10-17 22:22:02,263 log 14180 3784 Not Found: /manifest.json
+WARNING 2025-10-17 22:22:03,319 log 14180 19944 Not Found: /manifest.json
+WARNING 2025-10-17 22:22:21,771 log 14180 25220 Not Found: /manifest.json
+WARNING 2025-10-17 22:22:21,797 log 14180 17424 Not Found: /manifest.json
+INFO 2025-10-18 23:21:33,874 autoreload 3828 11680 Watching for file changes with StatReloader
+WARNING 2025-10-18 23:23:39,072 log 3828 13460 Not Found: /favicon.ico
+WARNING 2025-10-18 23:23:39,346 log 3828 22288 Not Found: /manifest.json
+INFO 2025-10-18 23:33:49,179 autoreload 11032 22508 Watching for file changes with StatReloader
+WARNING 2025-10-18 23:34:25,097 log 11032 9024 Not Found: /manifest.json
+WARNING 2025-10-18 23:34:35,131 log 11032 3352 Not Found: /main.b2ca0a3de1fccf39dad1.hot-update.json
+WARNING 2025-10-18 23:34:35,488 log 11032 11744 Not Found: /manifest.json
+WARNING 2025-10-18 23:34:54,857 log 11032 9068 Bad Request: /api/auth/register/
+INFO 2025-10-22 08:50:05,998 autoreload 28116 19828 Watching for file changes with StatReloader
+WARNING 2025-10-22 08:51:38,700 log 28116 25176 Not Found: /favicon.ico
+WARNING 2025-10-22 08:51:38,721 log 28116 26644 Not Found: /manifest.json
+WARNING 2025-10-22 08:52:19,519 log 28116 17648 Not Found: /manifest.json
+WARNING 2025-10-22 09:29:19,380 log 28116 13036 Not Found: /favicon.ico
+WARNING 2025-10-22 09:29:19,890 log 28116 13732 Not Found: /manifest.json
+WARNING 2025-10-22 09:32:47,414 log 28116 12776 Not Found: /favicon.ico
+WARNING 2025-10-22 09:32:47,703 log 28116 3488 Not Found: /manifest.json
+INFO 2025-10-22 10:43:55,325 autoreload 11828 25428 Watching for file changes with StatReloader
+WARNING 2025-10-22 10:45:25,898 log 11828 10668 Not Found: /favicon.ico
+WARNING 2025-10-22 10:55:45,596 log 11828 11964 Not Found: /favicon.ico
+WARNING 2025-10-22 10:55:45,884 log 11828 26168 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:55,750 log 11828 26576 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:56,555 log 11828 25732 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:56,750 log 11828 7760 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:56,860 log 11828 28700 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:57,091 log 11828 16320 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:57,956 log 11828 21748 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:58,944 log 11828 12228 Not Found: /manifest.json
+WARNING 2025-10-22 10:55:59,661 log 11828 2644 Not Found: /manifest.json
+INFO 2025-10-22 16:35:59,569 autoreload 20436 13428 Watching for file changes with StatReloader
+INFO 2025-10-22 16:37:04,368 autoreload 12404 1312 Watching for file changes with StatReloader
+WARNING 2025-10-22 16:37:46,126 log 20436 19820 Not Found: /favicon.ico
+WARNING 2025-10-22 16:37:46,407 log 20436 14672 Not Found: /manifest.json
+WARNING 2025-10-22 16:38:04,592 log 20436 26708 Not Found: /@vite/client
+INFO 2025-10-23 14:10:04,998 autoreload 27228 1752 Watching for file changes with StatReloader
+WARNING 2025-10-23 14:11:20,140 log 27228 26604 Not Found: /favicon.ico
+WARNING 2025-10-23 14:11:20,396 log 27228 24472 Not Found: /manifest.json
+INFO 2025-10-23 14:33:49,008 autoreload 14988 28876 Watching for file changes with StatReloader
+WARNING 2025-10-23 14:34:21,876 log 14988 18136 Not Found: /manifest.json
+INFO 2025-10-23 14:41:31,879 autoreload 14988 28876 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-23 14:41:37,520 autoreload 26192 22004 Watching for file changes with StatReloader
+INFO 2025-10-23 14:43:01,371 autoreload 26192 22004 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-23 14:43:05,290 autoreload 13248 13108 Watching for file changes with StatReloader
+WARNING 2025-10-23 14:44:20,662 log 13248 5488 Not Found: /@vite/client
+INFO 2025-10-23 14:45:36,015 autoreload 21812 25696 Watching for file changes with StatReloader
+WARNING 2025-10-23 14:45:51,766 log 21812 27396 Not Found: /favicon.ico
+WARNING 2025-10-23 14:45:52,057 log 21812 15060 Not Found: /manifest.json
+WARNING 2025-10-23 14:45:54,553 log 21812 25672 Not Found: /main.c99061d3dc25fe1cf961.hot-update.json
+WARNING 2025-10-23 14:45:54,956 log 21812 24620 Not Found: /@vite/client
+WARNING 2025-10-23 14:47:56,523 log 21812 4508 Not Found: /favicon.ico
+WARNING 2025-10-23 14:47:56,821 log 21812 2280 Not Found: /manifest.json
+INFO 2025-10-23 14:48:52,314 autoreload 21812 25696 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-23 14:48:55,848 autoreload 21868 22140 Watching for file changes with StatReloader
+INFO 2025-10-23 14:49:01,648 autoreload 21864 18128 Watching for file changes with StatReloader
+INFO 2025-10-23 14:49:24,491 autoreload 21864 18128 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-23 14:49:25,283 autoreload 21868 22140 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-23 14:49:27,502 autoreload 1428 14120 Watching for file changes with StatReloader
+INFO 2025-10-23 14:49:28,178 autoreload 21820 25348 Watching for file changes with StatReloader
+INFO 2025-10-26 20:39:37,016 autoreload 6260 21312 Watching for file changes with StatReloader
+INFO 2025-10-26 20:43:35,110 autoreload 4232 19616 Watching for file changes with StatReloader
+WARNING 2025-10-26 20:44:10,615 log 4232 12460 Not Found: /main.bbc75c4a1abe3a264db9.hot-update.json
+WARNING 2025-10-26 20:44:11,143 log 4232 10940 Not Found: /favicon.ico
+WARNING 2025-10-26 20:44:11,975 log 4232 6536 Not Found: /manifest.json
+WARNING 2025-10-26 20:44:12,029 log 4232 9160 Not Found: /manifest.json
+INFO 2025-10-26 20:46:04,211 autoreload 4232 19616 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-26 20:46:07,678 autoreload 20288 20776 Watching for file changes with StatReloader
+INFO 2025-10-26 20:46:26,893 autoreload 20288 20776 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-26 20:46:30,039 autoreload 21760 20956 Watching for file changes with StatReloader
+INFO 2025-10-26 20:47:11,430 autoreload 20660 17564 Watching for file changes with StatReloader
+WARNING 2025-10-26 20:48:42,706 log 21760 13572 Not Found: /manifest.json
+INFO 2025-10-26 20:49:43,981 autoreload 2736 9588 Watching for file changes with StatReloader
+WARNING 2025-10-26 20:50:08,918 log 20660 5500 Not Found: /manifest.json
+INFO 2025-10-26 20:52:18,217 autoreload 19492 19616 Watching for file changes with StatReloader
+WARNING 2025-10-26 20:52:49,923 log 19492 6676 Not Found: /manifest.json
+INFO 2025-10-26 20:56:57,580 autoreload 20088 13932 Watching for file changes with StatReloader
+WARNING 2025-10-26 20:57:27,611 log 20088 18916 Not Found: /manifest.json
+INFO 2025-10-26 20:59:35,554 autoreload 20088 13932 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 20:59:38,533 autoreload 21932 21536 Watching for file changes with StatReloader
+INFO 2025-10-26 21:00:18,308 autoreload 21932 21536 C:\Users\lokes\final\project\backend\invoices\views.py changed, reloading.
+INFO 2025-10-26 21:00:21,661 autoreload 14300 15640 Watching for file changes with StatReloader
+INFO 2025-10-26 21:01:18,382 autoreload 19548 6520 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:01:50,046 log 14300 20076 Not Found: /manifest.json
+WARNING 2025-10-26 21:01:50,063 log 14300 2312 Not Found: /favicon.ico
+INFO 2025-10-26 21:03:25,197 autoreload 14300 15640 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:03:25,380 autoreload 19548 6520 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:03:28,100 autoreload 23400 21332 Watching for file changes with StatReloader
+INFO 2025-10-26 21:03:28,257 autoreload 14488 23144 Watching for file changes with StatReloader
+INFO 2025-10-26 21:03:52,783 autoreload 14488 23144 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:03:52,928 autoreload 23400 21332 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:03:55,581 autoreload 20236 23224 Watching for file changes with StatReloader
+INFO 2025-10-26 21:03:55,686 autoreload 9632 10264 Watching for file changes with StatReloader
+INFO 2025-10-26 21:04:17,710 autoreload 9632 10264 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:04:17,758 autoreload 20236 23224 C:\Users\lokes\final\project\backend\nlp_module\invoice_processor.py changed, reloading.
+INFO 2025-10-26 21:04:22,692 autoreload 13220 22168 Watching for file changes with StatReloader
+INFO 2025-10-26 21:04:22,703 autoreload 20032 13084 Watching for file changes with StatReloader
+INFO 2025-10-26 21:04:28,461 autoreload 21932 4748 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:05:04,222 log 13220 5000 Not Found: /favicon.ico
+WARNING 2025-10-26 21:06:54,451 log 13220 2860 Not Found: /favicon.ico
+WARNING 2025-10-26 21:07:44,340 log 13220 12532 Not Found: /favicon.ico
+WARNING 2025-10-26 21:07:44,642 log 13220 16068 Not Found: /manifest.json
+INFO 2025-10-26 21:08:49,975 autoreload 18240 5748 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:09:22,734 log 18240 13532 Not Found: /favicon.ico
+WARNING 2025-10-26 21:09:22,862 log 18240 16656 Not Found: /manifest.json
+INFO 2025-10-26 21:10:45,222 autoreload 2424 22736 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:12:08,197 log 2424 12284 Not Found: /manifest.json
+WARNING 2025-10-26 21:12:14,343 log 2424 16856 Not Found: /manifest.json
+WARNING 2025-10-26 21:12:15,152 log 2424 4544 Not Found: /manifest.json
+INFO 2025-10-26 21:16:27,283 autoreload 2424 22736 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-26 21:16:31,345 autoreload 11720 1960 Watching for file changes with StatReloader
+INFO 2025-10-26 21:18:07,271 autoreload 11720 1960 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-26 21:18:12,288 autoreload 21684 9200 Watching for file changes with StatReloader
+INFO 2025-10-26 21:18:57,860 autoreload 20768 15316 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:19:54,650 log 21684 1980 Not Found: /favicon.ico
+WARNING 2025-10-26 21:19:54,961 log 21684 5440 Not Found: /manifest.json
+INFO 2025-10-26 21:20:35,668 autoreload 22108 6948 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:20:57,558 log 21684 2084 Not Found: /manifest.json
+INFO 2025-10-26 21:23:46,071 autoreload 21684 9200 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-10-26 21:23:46,085 autoreload 22108 6948 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-10-26 21:23:49,486 autoreload 15832 21752 Watching for file changes with StatReloader
+INFO 2025-10-26 21:23:49,507 autoreload 23436 12916 Watching for file changes with StatReloader
+INFO 2025-10-26 21:24:40,730 autoreload 23436 12916 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-10-26 21:24:40,859 autoreload 15832 21752 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-10-26 21:24:45,305 autoreload 22052 13184 Watching for file changes with StatReloader
+INFO 2025-10-26 21:24:45,686 autoreload 13416 20240 Watching for file changes with StatReloader
+INFO 2025-10-26 21:25:11,941 autoreload 15964 21268 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:25:54,993 log 22052 20148 Not Found: /manifest.json
+WARNING 2025-10-26 21:25:55,014 log 22052 8888 Not Found: /favicon.ico
+INFO 2025-10-26 21:27:45,741 autoreload 20788 2860 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:28:01,474 log 20788 15224 Not Found: /favicon.ico
+WARNING 2025-10-26 21:28:01,765 log 20788 12572 Not Found: /manifest.json
+INFO 2025-10-26 21:30:44,441 autoreload 20788 2860 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-10-26 21:30:47,440 autoreload 4232 2776 Watching for file changes with StatReloader
+INFO 2025-10-26 21:31:59,840 autoreload 13256 9308 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:32:25,927 log 4232 22028 Not Found: /manifest.json
+INFO 2025-10-26 21:34:10,166 autoreload 388 8996 Watching for file changes with StatReloader
+WARNING 2025-10-26 21:34:29,325 log 13256 19784 Not Found: /favicon.ico
+WARNING 2025-10-26 21:34:29,372 log 13256 5416 Not Found: /manifest.json
+INFO 2025-10-27 08:56:34,595 autoreload 3152 15408 Watching for file changes with StatReloader
+WARNING 2025-10-27 08:57:29,874 log 3152 11548 Not Found: /favicon.ico
+WARNING 2025-10-27 08:57:29,917 log 3152 22348 Not Found: /manifest.json
+WARNING 2025-10-27 08:59:58,599 log 3152 20280 Not Found: /manifest.json
+WARNING 2025-10-27 09:00:53,802 log 3152 2648 Not Found: /manifest.json
+INFO 2025-10-31 09:36:15,345 autoreload 24116 15856 Watching for file changes with StatReloader
+WARNING 2025-10-31 09:38:00,957 log 24116 15832 Not Found: /favicon.ico
+WARNING 2025-10-31 09:38:01,213 log 24116 23956 Not Found: /manifest.json
+INFO 2025-10-31 16:34:49,558 autoreload 9372 15620 Watching for file changes with StatReloader
+WARNING 2025-10-31 16:36:22,420 log 9372 13880 Not Found: /favicon.ico
+WARNING 2025-10-31 16:36:22,648 log 9372 12480 Not Found: /manifest.json
+INFO 2025-10-31 17:14:27,089 autoreload 12932 2636 Watching for file changes with StatReloader
+WARNING 2025-10-31 17:14:48,169 log 12932 15024 Not Found: /manifest.json
+INFO 2025-11-09 18:43:50,127 autoreload 2484 15112 Watching for file changes with StatReloader
+INFO 2025-11-09 18:46:12,289 autoreload 2484 15112 C:\Users\lokes\AppData\Local\Programs\Python\Python310\Lib\site-packages\google\protobuf\descriptor_database.py changed, reloading.
+INFO 2025-11-09 18:46:14,304 autoreload 16392 18720 Watching for file changes with StatReloader
+INFO 2025-11-09 18:47:01,414 autoreload 3308 17872 Watching for file changes with StatReloader
+WARNING 2025-11-09 18:47:21,156 log 16392 21068 Not Found: /favicon.ico
+WARNING 2025-11-09 18:47:49,711 log 16392 19428 Not Found: /favicon.ico
+WARNING 2025-11-09 18:47:49,725 log 16392 18784 Not Found: /manifest.json
+WARNING 2025-11-09 18:51:04,103 log 16392 12208 Not Found: /favicon.ico
+WARNING 2025-11-09 18:51:04,448 log 16392 2976 Not Found: /manifest.json
+INFO 2025-11-09 18:51:56,173 autoreload 15884 24172 Watching for file changes with StatReloader
+WARNING 2025-11-09 18:52:21,200 log 16392 24004 Not Found: /manifest.json
+WARNING 2025-11-09 18:54:35,407 log 16392 26744 Not Found: /manifest.json
+WARNING 2025-11-09 19:07:45,552 log 16392 25228 Not Found: /manifest.json
+WARNING 2025-11-09 19:08:25,103 log 16392 14284 Not Found: /manifest.json
+WARNING 2025-11-09 19:08:34,014 log 16392 23880 Not Found: /manifest.json
+WARNING 2025-11-09 19:08:34,433 log 16392 13968 Not Found: /manifest.json
+WARNING 2025-11-09 19:08:35,236 log 16392 14852 Not Found: /manifest.json
+WARNING 2025-11-09 19:08:36,079 log 16392 13276 Not Found: /manifest.json
+WARNING 2025-11-09 19:15:42,978 log 16392 7836 Not Found: /favicon.ico
+INFO 2025-11-09 19:24:27,403 autoreload 22020 14904 Watching for file changes with StatReloader
+WARNING 2025-11-09 19:25:47,556 log 16392 24028 Not Found: /main.f4d0922515091c595ddd.hot-update.json
+WARNING 2025-11-09 19:25:47,600 log 16392 16892 Not Found: /main.f4d0922515091c595ddd.hot-update.json
+WARNING 2025-11-09 19:25:48,578 log 16392 24828 Not Found: /manifest.json
+WARNING 2025-11-09 19:25:48,620 log 16392 6612 Not Found: /manifest.json
+WARNING 2025-11-09 19:25:48,740 log 16392 16908 Not Found: /manifest.json
+WARNING 2025-11-09 19:26:08,347 log 16392 24148 Not Found: /manifest.json
+INFO 2025-11-09 19:29:53,538 autoreload 16392 18720 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-11-09 19:29:53,650 autoreload 22020 14904 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-11-09 19:29:55,837 autoreload 17976 10544 Watching for file changes with StatReloader
+INFO 2025-11-09 19:29:55,882 autoreload 24512 16336 Watching for file changes with StatReloader
+INFO 2025-11-09 19:30:27,350 autoreload 17976 10544 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-11-09 19:30:27,418 autoreload 24512 16336 C:\Users\lokes\final\project\backend\recommendations\pdf_analyzer.py changed, reloading.
+INFO 2025-11-09 19:30:29,996 autoreload 19760 10116 Watching for file changes with StatReloader
+INFO 2025-11-09 19:30:30,050 autoreload 12404 26144 Watching for file changes with StatReloader
+INFO 2025-11-09 19:35:23,200 autoreload 4336 9352 Watching for file changes with StatReloader
+WARNING 2025-11-09 19:36:34,452 log 12404 23392 Not Found: /manifest.json
+WARNING 2025-11-09 19:46:48,422 log 12404 26896 Not Found: /manifest.json
+WARNING 2025-11-09 19:47:03,677 log 12404 27240 Not Found: /manifest.json
+INFO 2025-11-09 19:47:22,896 autoreload 27448 9468 Watching for file changes with StatReloader
+WARNING 2025-11-09 19:47:41,801 log 12404 5492 Not Found: /main.df3aaf9238fdba9217ae.hot-update.json
+WARNING 2025-11-09 19:47:41,850 log 12404 3236 Not Found: /main.df3aaf9238fdba9217ae.hot-update.json
+WARNING 2025-11-09 19:47:41,896 log 12404 13964 Not Found: /main.df3aaf9238fdba9217ae.hot-update.json
+WARNING 2025-11-09 19:47:42,109 log 12404 21496 Not Found: /main.df3aaf9238fdba9217ae.hot-update.json
+WARNING 2025-11-09 19:47:42,603 log 12404 6120 Not Found: /manifest.json
+WARNING 2025-11-09 19:47:42,640 log 12404 10608 Not Found: /manifest.json
+WARNING 2025-11-09 19:47:42,810 log 12404 22024 Not Found: /manifest.json
+WARNING 2025-11-09 19:47:43,956 log 12404 18272 Not Found: /manifest.json
+WARNING 2025-11-09 19:47:44,077 log 12404 20900 Not Found: /manifest.json
+WARNING 2025-11-09 19:49:40,528 log 12404 22564 Not Found: /manifest.json
+WARNING 2025-11-09 19:54:49,732 log 12404 22680 Not Found: /manifest.json
+WARNING 2025-11-09 20:04:04,383 log 12404 14852 Not Found: /manifest.json
+WARNING 2025-11-09 20:05:21,971 log 12404 10248 Not Found: /manifest.json
+WARNING 2025-11-09 20:07:23,137 log 12404 1880 Not Found: /manifest.json
+WARNING 2025-11-09 20:11:14,878 log 12404 5468 Not Found: /manifest.json
+WARNING 2025-11-09 20:13:56,268 log 12404 24612 Not Found: /manifest.json
+WARNING 2025-11-09 20:14:56,882 log 12404 23264 Not Found: /manifest.json
+WARNING 2025-11-09 20:15:00,126 log 12404 2020 Not Found: /manifest.json
+WARNING 2025-11-09 20:15:19,204 log 12404 16332 Not Found: /manifest.json
+WARNING 2025-11-09 20:20:12,607 log 12404 4428 Not Found: /manifest.json
+WARNING 2025-11-09 20:21:04,257 log 12404 24152 Not Found: /manifest.json
+WARNING 2025-11-09 20:26:56,984 log 12404 27036 Not Found: /manifest.json
+INFO 2025-11-09 20:48:29,006 autoreload 11920 17608 Watching for file changes with StatReloader
+WARNING 2025-11-09 20:49:22,515 log 12404 1080 Not Found: /manifest.json
+WARNING 2025-11-09 20:49:25,173 log 12404 23532 Not Found: /manifest.json
+WARNING 2025-11-09 20:49:25,946 log 12404 12636 Not Found: /manifest.json
+WARNING 2025-11-09 20:49:26,184 log 12404 26540 Not Found: /manifest.json
+WARNING 2025-11-09 20:49:26,295 log 12404 26496 Not Found: /manifest.json
+WARNING 2025-11-09 20:58:50,653 log 12404 23476 Not Found: /manifest.json
+WARNING 2025-11-09 20:58:50,696 log 12404 10720 Not Found: /favicon.ico
+INFO 2025-11-09 20:59:40,564 autoreload 25768 5572 Watching for file changes with StatReloader
+WARNING 2025-11-09 21:00:21,501 log 12404 18424 Not Found: /manifest.json
+INFO 2025-11-09 21:06:53,700 autoreload 13572 12888 Watching for file changes with StatReloader
+WARNING 2025-11-09 21:27:20,019 log 12404 23108 Not Found: /favicon.ico
+WARNING 2025-11-09 21:27:21,387 log 12404 21896 Not Found: /manifest.json
+WARNING 2025-11-09 21:27:57,924 log 12404 10532 Not Found: /manifest.json
+INFO 2025-11-10 15:03:43,661 autoreload 23064 9352 Watching for file changes with StatReloader
+INFO 2025-11-10 15:05:07,245 autoreload 28520 13512 Watching for file changes with StatReloader
+WARNING 2025-11-10 15:05:56,088 log 28520 21404 Not Found: /favicon.ico
+WARNING 2025-11-10 15:05:56,283 log 28520 6180 Not Found: /manifest.json
+INFO 2025-11-10 15:09:54,276 autoreload 29544 18520 Watching for file changes with StatReloader
+WARNING 2025-11-10 15:13:38,474 log 29544 27388 Not Found: /manifest.json
+INFO 2025-11-10 15:17:59,305 autoreload 29064 14652 Watching for file changes with StatReloader
+WARNING 2025-11-10 15:18:43,022 log 29064 3184 Not Found: /manifest.json
+WARNING 2025-11-10 15:18:46,121 log 29064 10028 Not Found: /main.6b1d429948c8ed62ebd7.hot-update.json
+WARNING 2025-11-10 15:18:46,852 log 29064 28408 Not Found: /manifest.json
+WARNING 2025-11-10 15:19:06,630 log 29064 21560 Not Found: /manifest.json
+WARNING 2025-11-10 15:22:17,834 log 29064 14468 Not Found: /manifest.json
+WARNING 2025-11-10 15:25:09,364 log 29064 16268 Not Found: /manifest.json
+WARNING 2025-11-10 15:30:38,631 log 29064 25836 Not Found: /manifest.json
+WARNING 2025-11-10 15:32:46,409 log 29064 18208 Not Found: /manifest.json
+WARNING 2025-11-10 15:36:35,106 log 29064 32612 Not Found: /favicon.ico
+WARNING 2025-11-10 15:36:35,743 log 29064 14448 Not Found: /manifest.json
+INFO 2025-11-17 11:37:50,185 autoreload 29480 33076 Watching for file changes with StatReloader
+WARNING 2025-11-17 11:39:22,527 log 29480 10016 Not Found: /favicon.ico
+WARNING 2025-11-17 11:39:22,536 log 29480 24692 Not Found: /manifest.json
+WARNING 2025-11-17 11:42:22,727 log 29480 32868 Not Found: /manifest.json
+WARNING 2025-11-17 11:46:24,463 log 29480 32132 Not Found: /manifest.json
+INFO 2025-11-17 12:40:00,176 autoreload 27276 9788 Watching for file changes with StatReloader
+WARNING 2025-11-17 12:40:47,372 log 27276 3864 Not Found: /manifest.json
+WARNING 2025-11-17 12:44:33,661 log 27276 19968 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:07,979 log 27276 23644 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:11,306 log 27276 14396 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:11,469 log 27276 14312 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:11,648 log 27276 7384 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:11,840 log 27276 24692 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:12,064 log 27276 31816 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:12,839 log 27276 30696 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:41,967 log 27276 5032 Not Found: /manifest.json
+WARNING 2025-11-17 12:50:41,985 log 27276 10128 Not Found: /favicon.ico
+WARNING 2025-11-17 12:50:56,812 log 27276 132 Not Found: /manifest.json
+WARNING 2025-11-17 12:53:43,371 log 27276 23168 Not Found: /manifest.json
+WARNING 2025-11-17 12:59:35,887 log 27276 12620 Not Found: /manifest.json
+WARNING 2025-11-17 13:00:01,318 log 27276 32612 Not Found: /manifest.json
+WARNING 2025-11-17 13:00:13,631 log 27276 20120 Not Found: /manifest.json
+WARNING 2025-11-17 13:04:19,730 log 27276 28336 Not Found: /manifest.json
+WARNING 2025-11-17 13:08:24,450 log 27276 15472 Not Found: /manifest.json
+WARNING 2025-11-17 13:08:26,307 log 27276 28080 Not Found: /manifest.json
+WARNING 2025-11-17 13:13:02,805 log 27276 26120 Not Found: /manifest.json
+WARNING 2025-11-17 13:13:06,794 log 27276 33696 Not Found: /manifest.json
+WARNING 2025-11-17 13:18:09,567 log 27276 4776 Not Found: /assets/leaf.png
+WARNING 2025-11-17 13:18:34,567 log 27276 7032 Not Found: /assets/leaf.png
+WARNING 2025-11-17 13:19:39,898 log 27276 30000 Not Found: /assets/leaf.png
+WARNING 2025-11-17 13:22:39,111 log 27276 27536 Not Found: /assets/leaf.png
+INFO 2025-11-17 13:28:49,292 autoreload 13320 32684 Watching for file changes with StatReloader
+INFO 2025-11-17 13:31:30,156 autoreload 18032 6284 Watching for file changes with StatReloader
+WARNING 2025-11-17 13:36:24,890 log 18032 26008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:38:00,819 log 18032 25288 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:38:00,837 log 18032 25288 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:38:04,996 log 18032 25288 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:38:05,481 log 18032 25288 Unauthorized: /api/auth/profile/
+INFO 2025-11-17 13:38:36,256 autoreload 25828 27272 Watching for file changes with StatReloader
+WARNING 2025-11-17 13:38:59,767 log 25828 10980 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:38:59,780 log 25828 28516 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:00,928 log 25828 30360 Not Found: /main.86468b9d82b5e3c99a46.hot-update.json
+WARNING 2025-11-17 13:39:01,436 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:01,456 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:09,983 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:09,987 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:10,172 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 13:39:10,176 log 25828 2244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:22,472 log 25828 30220 Not Found: /favicon.ico
+WARNING 2025-11-17 15:48:22,808 log 25828 536 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:22,815 log 25828 536 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:27,262 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:27,273 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:51,392 log 25828 27396 Bad Request: /api/auth/register/
+WARNING 2025-11-17 15:48:58,941 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:48:58,945 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:11,186 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:11,191 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:16,746 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:16,751 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:18,794 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:18,798 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:20,435 log 25828 27396 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:49:20,441 log 25828 27396 Unauthorized: /api/auth/profile/
+INFO 2025-11-17 15:50:23,320 autoreload 21220 21936 Watching for file changes with StatReloader
+WARNING 2025-11-17 15:50:45,546 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:50:45,577 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:50:46,121 log 21220 7120 Not Found: /main.a51f49a1af23fd6f4dd2.hot-update.json
+WARNING 2025-11-17 15:50:56,935 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:50:56,940 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:51:00,767 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:51:00,772 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:52:18,528 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:52:18,533 log 21220 11008 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:55:21,289 log 21220 22164 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:55:21,294 log 21220 22164 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:56:37,225 log 21220 22164 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 15:56:37,229 log 21220 22164 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:02:58,490 log 21220 16924 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:02:58,495 log 21220 16924 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:08:18,261 log 21220 9832 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:08:18,304 log 21220 9832 Unauthorized: /api/auth/profile/
+INFO 2025-11-17 16:08:37,525 autoreload 30016 11220 Watching for file changes with StatReloader
+WARNING 2025-11-17 16:08:57,756 log 30016 7020 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:08:57,767 log 30016 7020 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:09:25,673 log 30016 18804 Not Found: /favicon.ico
+WARNING 2025-11-17 16:11:16,365 log 30016 11424 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:11:16,368 log 30016 11424 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:11:16,383 log 30016 1112 Not Found: /main.9c93f2aa47e6ed17089d.hot-update.json
+WARNING 2025-11-17 16:13:44,125 log 30016 4552 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:13:44,129 log 30016 4552 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:13:48,744 log 30016 4552 Bad Request: /api/auth/register/
+WARNING 2025-11-17 16:15:46,291 log 30016 4552 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:15:46,308 log 30016 4552 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:18:29,074 log 30016 24816 Not Found: /main.8cf24641a1950465ab4c.hot-update.json
+WARNING 2025-11-17 16:18:29,114 log 30016 6608 Not Found: /main.8cf24641a1950465ab4c.hot-update.json
+WARNING 2025-11-17 16:18:29,718 log 30016 22716 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:18:29,736 log 30016 22716 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:31,575 log 30016 13188 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:31,592 log 30016 13188 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:53,831 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:53,836 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:55,381 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:55,386 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:56,645 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:56,651 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:57,907 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:57,913 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:59,174 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:19:59,180 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:00,336 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:00,345 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:01,458 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:01,464 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:02,606 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:02,611 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:03,352 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:03,356 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:03,721 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:03,726 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,682 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,687 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,852 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,856 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,978 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:04,985 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,154 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,165 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,290 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,297 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,486 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,493 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,658 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,665 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,805 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,811 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,963 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:05,969 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,124 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,129 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,287 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,292 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,537 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:06,544 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:20:53,573 log 30016 29732 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:22:55,728 log 30016 21980 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:22:55,738 log 30016 21980 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:25,065 log 30016 29488 Not Found: /main.5e47c6f3cf811fd6f6f5.hot-update.json
+WARNING 2025-11-17 16:29:25,964 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:25,978 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:25,987 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:25,990 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:38,562 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:29:38,569 log 30016 20352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:30:49,632 log 30016 19908 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:30:49,654 log 30016 32712 Not Found: /assets/co2.png
+WARNING 2025-11-17 16:30:49,677 log 30016 22512 Unauthorized: /api/auth/profile/
+WARNING 2025-11-17 16:39:26,388 log 30016 14308 Not Found: /assets/co2.png
+INFO 2025-11-23 01:33:25,140 autoreload 1780 13136 Watching for file changes with StatReloader
+WARNING 2025-11-23 01:34:36,455 log 1780 18136 Not Found: /assets/co2.png
+WARNING 2025-11-23 01:34:36,529 log 1780 2168 Not Found: /favicon.ico
+WARNING 2025-11-23 01:34:36,674 log 1780 18076 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 01:34:36,686 log 1780 18076 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:09:10,866 log 1780 15136 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:09:10,963 log 1780 25508 Not Found: /favicon.ico
+WARNING 2025-11-23 11:09:11,025 log 1780 21180 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:09:11,112 log 1780 21180 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 11:21:48,369 autoreload 1780 13136 C:\Users\lokes\final\project\backend\simulations\views.py changed, reloading.
+INFO 2025-11-23 11:21:55,276 autoreload 24420 26408 Watching for file changes with StatReloader
+INFO 2025-11-23 11:22:58,108 autoreload 24420 26408 C:\Users\lokes\final\project\backend\simulations\urls.py changed, reloading.
+INFO 2025-11-23 11:23:02,292 autoreload 17424 17184 Watching for file changes with StatReloader
+INFO 2025-11-23 11:25:23,084 autoreload 1416 13644 Watching for file changes with StatReloader
+WARNING 2025-11-23 11:25:55,304 log 17424 20300 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:25:55,342 log 17424 18196 Not Found: /favicon.ico
+WARNING 2025-11-23 11:25:55,562 log 17424 1356 Not Found: /main.877d529abeffaec95dc5.hot-update.json
+WARNING 2025-11-23 11:25:55,641 log 17424 6444 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:25:55,654 log 17424 13856 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:25:56,476 log 17424 9984 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:25:56,709 log 17424 5148 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:25:56,715 log 17424 5148 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 11:33:30,455 autoreload 20860 15112 Watching for file changes with StatReloader
+WARNING 2025-11-23 11:34:06,279 log 17424 25084 Not Found: /main.74b78e635b6ae4657624.hot-update.json
+WARNING 2025-11-23 11:34:06,549 log 17424 20752 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:34:06,635 log 17424 18992 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:34:06,646 log 17424 15352 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:34:07,461 log 17424 14760 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:34:07,740 log 17424 10220 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:34:07,770 log 17424 10220 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:40:34,214 log 17424 13420 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:40:34,218 log 17424 22756 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:18,931 log 17424 13420 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:18,947 log 17424 22756 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:41,954 log 17424 13420 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:41,966 log 17424 13420 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:41,968 log 17424 22756 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:41:41,980 log 17424 22756 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 11:43:10,931 autoreload 8336 26604 Watching for file changes with StatReloader
+WARNING 2025-11-23 11:43:52,663 log 17424 21552 Not Found: /main.6c58a5972e7140e7a132.hot-update.json
+WARNING 2025-11-23 11:43:52,948 log 17424 10524 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:43:53,351 log 17424 1836 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:43:53,364 log 17424 1836 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:43:59,630 log 17424 10444 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:44:28,341 log 17424 18416 Bad Request: /api/auth/register/
+WARNING 2025-11-23 11:44:49,574 log 17424 8368 Not Found: /assets/co2.png
+INFO 2025-11-23 11:50:43,840 autoreload 20592 18248 Watching for file changes with StatReloader
+WARNING 2025-11-23 11:51:20,257 log 17424 10820 Not Found: /main.c2805f292601f23c979f.hot-update.json
+WARNING 2025-11-23 11:51:20,371 log 17424 24740 Not Found: /assets/co2.png
+WARNING 2025-11-23 11:51:20,721 log 17424 26232 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:51:20,727 log 17424 26232 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:51:25,022 log 17424 26232 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:51:25,027 log 17424 26232 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 11:51:28,096 log 17424 11888 Not Found: /assets/co2.png
+INFO 2025-11-23 11:56:02,151 autoreload 17424 17184 C:\Users\lokes\final\project\backend\users\models.py changed, reloading.
+INFO 2025-11-23 11:56:02,293 autoreload 20592 18248 C:\Users\lokes\final\project\backend\users\models.py changed, reloading.
+INFO 2025-11-23 11:56:05,352 autoreload 26328 22188 Watching for file changes with StatReloader
+INFO 2025-11-23 11:56:05,388 autoreload 9948 20008 Watching for file changes with StatReloader
+INFO 2025-11-23 11:56:29,754 autoreload 9948 20008 C:\Users\lokes\final\project\backend\users\serializers.py changed, reloading.
+INFO 2025-11-23 11:56:29,963 autoreload 26328 22188 C:\Users\lokes\final\project\backend\users\serializers.py changed, reloading.
+INFO 2025-11-23 11:56:32,632 autoreload 6332 13428 Watching for file changes with StatReloader
+INFO 2025-11-23 11:56:32,876 autoreload 6092 6460 Watching for file changes with StatReloader
+INFO 2025-11-23 11:57:03,528 autoreload 6332 13428 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 11:57:03,583 autoreload 6092 6460 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 11:57:06,455 autoreload 18152 7912 Watching for file changes with StatReloader
+INFO 2025-11-23 11:57:06,545 autoreload 22064 11156 Watching for file changes with StatReloader
+INFO 2025-11-23 11:57:49,198 autoreload 18152 7912 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 11:57:49,224 autoreload 22064 11156 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 11:57:51,982 autoreload 13112 20896 Watching for file changes with StatReloader
+INFO 2025-11-23 11:57:52,073 autoreload 14924 25456 Watching for file changes with StatReloader
+INFO 2025-11-23 12:02:27,462 autoreload 13112 20896 C:\Users\lokes\final\project\backend\users\models.py changed, reloading.
+INFO 2025-11-23 12:02:27,464 autoreload 14924 25456 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 12:02:31,503 autoreload 22960 1828 Watching for file changes with StatReloader
+INFO 2025-11-23 12:02:31,556 autoreload 12788 15008 Watching for file changes with StatReloader
+INFO 2025-11-23 12:03:59,081 autoreload 19320 17804 Watching for file changes with StatReloader
+WARNING 2025-11-23 12:04:32,019 log 22960 14868 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:04:32,339 log 22960 15324 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:04:32,345 log 22960 15324 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:05:03,886 log 22960 15324 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:05:03,889 log 22960 15324 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:05:06,753 log 22960 16888 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:05:08,550 log 22960 22284 Not Found: /main.c401231b94d53d86924f.hot-update.json
+WARNING 2025-11-23 12:08:26,744 log 22960 6756 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:09:58,041 log 22960 24332 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:09:58,276 log 22960 9336 Not Found: /api/notifications/history/
+WARNING 2025-11-23 12:09:58,295 log 22960 17120 Not Found: /api/notifications/history/
+INFO 2025-11-23 12:10:50,664 autoreload 22960 1828 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 12:10:51,181 autoreload 19320 17804 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 12:10:53,757 autoreload 21056 13924 Watching for file changes with StatReloader
+INFO 2025-11-23 12:10:54,375 autoreload 18720 25680 Watching for file changes with StatReloader
+INFO 2025-11-23 12:13:10,872 autoreload 21056 13924 C:\Users\lokes\final\project\backend\notifications\views.py changed, reloading.
+INFO 2025-11-23 12:13:15,145 autoreload 26040 12460 Watching for file changes with StatReloader
+INFO 2025-11-23 12:16:04,095 autoreload 26040 12460 C:\Users\lokes\AppData\Local\Programs\Python\Python310\Lib\site-packages\pkg_resources\__init__.py changed, reloading.
+INFO 2025-11-23 12:16:07,592 autoreload 10960 6924 Watching for file changes with StatReloader
+INFO 2025-11-23 12:30:08,072 autoreload 10960 6924 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 12:30:09,964 autoreload 6500 12884 Watching for file changes with StatReloader
+INFO 2025-11-23 12:31:20,141 autoreload 6500 12884 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 12:31:22,023 autoreload 25160 16824 Watching for file changes with StatReloader
+INFO 2025-11-23 12:31:27,291 autoreload 6092 26592 Watching for file changes with StatReloader
+INFO 2025-11-23 12:34:34,504 autoreload 25160 16824 C:\Users\lokes\final\project\backend\notifications\views.py changed, reloading.
+INFO 2025-11-23 12:34:34,789 autoreload 6092 26592 C:\Users\lokes\final\project\backend\notifications\views.py changed, reloading.
+INFO 2025-11-23 12:34:36,347 autoreload 11956 25952 Watching for file changes with StatReloader
+INFO 2025-11-23 12:34:36,797 autoreload 4116 13712 Watching for file changes with StatReloader
+INFO 2025-11-23 12:35:05,639 autoreload 4116 13712 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 12:35:06,081 autoreload 11956 25952 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 12:35:07,740 autoreload 16592 23696 Watching for file changes with StatReloader
+INFO 2025-11-23 12:35:07,930 autoreload 24324 21272 Watching for file changes with StatReloader
+INFO 2025-11-23 12:35:28,276 autoreload 16592 23696 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 12:35:30,992 autoreload 12460 11100 Watching for file changes with StatReloader
+INFO 2025-11-23 12:39:31,132 autoreload 1696 13988 Watching for file changes with StatReloader
+INFO 2025-11-23 12:39:47,460 autoreload 12460 11100 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:39:47,738 autoreload 24324 21272 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:39:48,163 autoreload 1696 13988 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:39:49,240 autoreload 15352 7060 Watching for file changes with StatReloader
+INFO 2025-11-23 12:39:50,622 autoreload 15560 8592 Watching for file changes with StatReloader
+INFO 2025-11-23 12:39:51,325 autoreload 15132 26560 Watching for file changes with StatReloader
+INFO 2025-11-23 12:40:03,164 autoreload 15560 8592 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:40:03,174 autoreload 15352 7060 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:40:05,615 autoreload 14696 15256 Watching for file changes with StatReloader
+INFO 2025-11-23 12:40:05,616 autoreload 9028 3220 Watching for file changes with StatReloader
+INFO 2025-11-23 12:40:35,950 autoreload 14892 2844 Watching for file changes with StatReloader
+WARNING 2025-11-23 12:40:46,976 log 15132 1336 Not Found: /favicon.ico
+WARNING 2025-11-23 12:40:56,897 log 15132 10984 Not Found: /assets/co2.png
+INFO 2025-11-23 12:42:57,404 autoreload 24884 20864 Watching for file changes with StatReloader
+WARNING 2025-11-23 12:43:18,197 log 15132 5768 Not Found: /main.b67106029a777108cb32.hot-update.json
+WARNING 2025-11-23 12:43:18,212 log 15132 15916 Not Found: /main.b67106029a777108cb32.hot-update.json
+WARNING 2025-11-23 12:43:18,374 log 15132 11248 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:43:18,392 log 15132 22284 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:43:18,414 log 15132 25052 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:43:19,426 log 15132 10676 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:43:21,832 log 15132 25052 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:43:21,835 log 15132 25052 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:43:24,898 log 15132 17456 Not Found: /assets/co2.png
+INFO 2025-11-23 12:50:22,355 autoreload 14696 15256 C:\Users\lokes\final\project\backend\notifications\models.py changed, reloading.
+INFO 2025-11-23 12:50:22,652 autoreload 15132 26560 C:\Users\lokes\final\project\backend\notifications\models.py changed, reloading.
+INFO 2025-11-23 12:50:22,846 autoreload 14892 2844 C:\Users\lokes\final\project\backend\notifications\models.py changed, reloading.
+INFO 2025-11-23 12:50:23,091 autoreload 24884 20864 C:\Users\lokes\final\project\backend\notifications\models.py changed, reloading.
+INFO 2025-11-23 12:50:25,077 autoreload 18332 16344 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:25,562 autoreload 8588 14304 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:25,835 autoreload 2800 19296 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:26,549 autoreload 11528 18944 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:39,141 autoreload 18332 16344 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:50:39,795 autoreload 8588 14304 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:50:39,903 autoreload 2800 19296 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:50:42,216 autoreload 2632 16976 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:42,674 autoreload 11512 23412 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:42,810 autoreload 2560 12108 Watching for file changes with StatReloader
+INFO 2025-11-23 12:50:58,062 autoreload 2632 16976 C:\Users\lokes\final\project\backend\notifications\urls.py changed, reloading.
+INFO 2025-11-23 12:50:58,644 autoreload 11512 23412 C:\Users\lokes\final\project\backend\notifications\urls.py changed, reloading.
+INFO 2025-11-23 12:50:58,715 autoreload 2560 12108 C:\Users\lokes\final\project\backend\notifications\urls.py changed, reloading.
+INFO 2025-11-23 12:51:00,235 autoreload 11528 18944 C:\Users\lokes\final\project\backend\notifications\urls.py changed, reloading.
+INFO 2025-11-23 12:51:00,634 autoreload 20496 20160 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:01,271 autoreload 16656 8296 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:01,383 autoreload 25300 12492 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:04,381 autoreload 19576 10116 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:46,608 autoreload 25300 12492 C:\Users\lokes\final\project\backend\notifications\migrations\0002_add_closed_at.py changed, reloading.
+INFO 2025-11-23 12:51:46,622 autoreload 16656 8296 C:\Users\lokes\final\project\backend\notifications\serializers.py changed, reloading.
+INFO 2025-11-23 12:51:46,695 autoreload 19576 10116 C:\Users\lokes\final\project\backend\notifications\migrations\0002_add_closed_at.py changed, reloading.
+INFO 2025-11-23 12:51:47,025 autoreload 20496 20160 C:\Users\lokes\final\project\backend\notifications\migrations\0002_add_closed_at.py changed, reloading.
+INFO 2025-11-23 12:51:50,330 autoreload 9056 18228 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:50,334 autoreload 12452 11764 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:50,338 autoreload 23696 892 Watching for file changes with StatReloader
+INFO 2025-11-23 12:51:51,549 autoreload 20744 13100 Watching for file changes with StatReloader
+WARNING 2025-11-23 12:59:39,272 log 9056 23536 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:59:39,433 log 9056 23536 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:59:40,056 log 9056 13288 Not Found: /favicon.ico
+WARNING 2025-11-23 12:59:40,062 log 9056 11616 Not Found: /assets/co2.png
+WARNING 2025-11-23 12:59:42,349 log 9056 23536 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 12:59:42,352 log 9056 23536 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 13:00:36,999 autoreload 18764 20812 Watching for file changes with StatReloader
+WARNING 2025-11-23 13:01:07,187 log 23696 15972 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 13:01:07,299 log 23696 11276 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 13:01:07,383 log 23696 15364 Not Found: /main.5f0add9c61ca92c78b5a.hot-update.json
+WARNING 2025-11-23 13:01:07,412 log 23696 19548 Not Found: /main.5f0add9c61ca92c78b5a.hot-update.json
+WARNING 2025-11-23 13:01:07,426 log 23696 21132 Not Found: /assets/co2.png
+WARNING 2025-11-23 13:01:07,975 log 23696 6968 Not Found: /main.5f0add9c61ca92c78b5a.hot-update.json
+WARNING 2025-11-23 13:01:09,082 log 23696 12948 Not Found: /assets/co2.png
+WARNING 2025-11-23 13:01:09,124 log 23696 24232 Not Found: /assets/co2.png
+WARNING 2025-11-23 13:01:25,734 log 23696 13340 Not Found: /assets/co2.png
+INFO 2025-11-23 15:55:07,688 autoreload 3852 12340 Watching for file changes with StatReloader
+WARNING 2025-11-23 15:56:24,577 log 3852 3180 Not Found: /assets/co2.png
+WARNING 2025-11-23 15:56:24,670 log 3852 19868 Not Found: /favicon.ico
+WARNING 2025-11-23 15:56:24,743 log 3852 16208 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 15:56:24,769 log 3852 16208 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 15:56:41,286 log 3852 1244 Not Found: /assets/co2.png
+WARNING 2025-11-23 16:01:46,169 log 3852 5984 Not Found: /assets/co2.png
+WARNING 2025-11-23 16:01:46,219 log 3852 19176 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:01:46,235 log 3852 19176 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:02:00,445 log 3852 888 Not Found: /assets/co2.png
+WARNING 2025-11-23 16:02:00,495 log 3852 13356 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:02:00,532 log 3852 19176 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:04:26,725 log 3852 16884 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:04:26,759 log 3852 19176 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:04:26,988 log 3852 11672 Not Found: /favicon.ico
+WARNING 2025-11-23 16:04:35,973 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:35,979 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:35,986 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:36,998 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:39,186 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:39,194 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:39,200 log 3852 23260 Unauthorized: /api/notifications/history/
+WARNING 2025-11-23 16:04:53,677 log 3852 16884 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:04:53,691 log 3852 16884 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 16:05:24,916 autoreload 15864 5712 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:06:13,864 log 15864 10296 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:06:13,940 log 15864 10296 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:06:17,838 log 15864 19116 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:06:17,850 log 15864 19116 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:07:32,636 log 15864 10296 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:07:32,652 log 15864 10296 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:08:44,939 log 15864 452 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:08:44,962 log 15864 452 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:08:48,677 log 15864 19116 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:08:48,684 log 15864 19116 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 16:11:32,209 autoreload 15864 5712 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 16:11:40,363 autoreload 18976 16952 Watching for file changes with StatReloader
+INFO 2025-11-23 16:12:07,745 autoreload 2744 21280 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:12:58,382 log 2744 21820 Not Found: /favicon.ico
+WARNING 2025-11-23 16:13:24,609 log 2744 4000 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:13:24,652 log 2744 3992 Not Found: /favicon.ico
+WARNING 2025-11-23 16:13:24,672 log 2744 24068 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:13:27,631 log 2744 20108 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:13:27,649 log 2744 10900 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:19:53,926 log 2744 23304 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:19:53,956 log 2744 1964 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:19:54,043 log 2744 21500 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:19:54,052 log 2744 14340 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:19:54,106 log 2744 1780 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:19:54,149 log 2744 22480 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:19:54,158 log 2744 7600 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:19:54,171 log 2744 22424 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 16:20:53,652 autoreload 15672 13924 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:21:43,603 log 15672 12068 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:21:43,643 log 15672 26424 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:21:43,732 log 15672 1212 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:21:43,781 log 15672 23056 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:21:44,584 log 15672 3136 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:21:44,662 log 15672 5080 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 16:21:44,720 log 15672 24548 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:21:44,752 log 15672 26112 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 16:35:16,091 autoreload 1036 23684 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:35:48,183 log 1036 10488 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:35:48,208 log 1036 5636 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:35:48,366 log 1036 11752 Not Found: /api/auth/status/
+WARNING 2025-11-23 16:36:03,855 log 1036 26284 Forbidden: /api/recommendations/analyze-pdf/
+WARNING 2025-11-23 16:36:11,147 log 1036 9724 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 16:38:53,495 autoreload 1036 23684 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 16:38:56,091 autoreload 21536 19388 Watching for file changes with StatReloader
+INFO 2025-11-23 16:39:42,299 autoreload 21536 19388 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 16:39:44,720 autoreload 25740 25084 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:40:08,735 log 25740 18460 Forbidden: /api/recommendations/analyze-pdf/
+WARNING 2025-11-23 16:40:46,654 log 25740 24848 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 16:42:11,072 autoreload 25740 25084 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 16:42:13,024 autoreload 16716 15616 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:42:56,215 log 16716 19048 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 16:43:08,736 autoreload 12568 18400 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:43:45,822 log 12568 12804 Forbidden: /api/recommendations/analyze-pdf/
+WARNING 2025-11-23 16:43:54,685 log 12568 22440 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 16:43:56,354 log 12568 8272 Forbidden: /api/auth/login/
+INFO 2025-11-23 16:44:53,074 autoreload 12568 18400 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 16:44:54,334 autoreload 7496 25148 Watching for file changes with StatReloader
+INFO 2025-11-23 16:45:10,435 autoreload 21248 25104 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:45:38,173 log 21248 23272 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 16:45:39,909 log 21248 22904 Forbidden: /api/auth/login/
+INFO 2025-11-23 16:47:52,086 autoreload 26548 4624 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:48:01,688 log 26548 9336 Method Not Allowed: /api/auth/login/
+INFO 2025-11-23 16:48:38,834 autoreload 24848 25608 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:49:00,036 log 24848 24528 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 16:49:01,544 log 24848 26520 Forbidden: /api/auth/login/
+INFO 2025-11-23 16:52:39,867 autoreload 24848 25608 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 16:52:41,184 autoreload 12664 1676 Watching for file changes with StatReloader
+INFO 2025-11-23 16:53:12,258 autoreload 12664 1676 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 16:53:13,520 autoreload 17864 26032 Watching for file changes with StatReloader
+INFO 2025-11-23 16:53:22,253 autoreload 17864 26032 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 16:53:23,733 autoreload 17584 4040 Watching for file changes with StatReloader
+INFO 2025-11-23 16:53:34,630 autoreload 17584 4040 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 16:53:37,203 autoreload 14704 19072 Watching for file changes with StatReloader
+INFO 2025-11-23 16:54:36,707 autoreload 9972 20668 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:54:58,330 log 9972 18904 Not Found: /favicon.ico
+WARNING 2025-11-23 16:55:05,074 log 9972 13388 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 16:56:15,456 autoreload 636 22180 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:56:55,463 log 636 11668 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 16:57:20,833 autoreload 636 22180 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 16:57:22,501 autoreload 18068 5428 Watching for file changes with StatReloader
+INFO 2025-11-23 16:57:40,370 autoreload 18068 5428 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 16:57:41,809 autoreload 12512 21668 Watching for file changes with StatReloader
+INFO 2025-11-23 16:57:51,683 autoreload 12512 21668 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 16:57:53,484 autoreload 22744 6656 Watching for file changes with StatReloader
+INFO 2025-11-23 16:58:46,163 autoreload 11484 6772 Watching for file changes with StatReloader
+WARNING 2025-11-23 16:59:08,447 middleware_debug 11484 10864 403 detected on /api/recommendations/analyze-pdf/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3000', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3000', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3000/ai-suggestions', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'multipart/form-data; boundary=----WebKitFormBoundary4xMgAZ7CFM1trx2K', 'CONTENT_LENGTH': '2269', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 16:59:08,448 log 11484 10864 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 17:00:30,181 autoreload 11484 6772 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:00:31,669 autoreload 20608 14376 Watching for file changes with StatReloader
+INFO 2025-11-23 17:00:40,230 autoreload 20608 14376 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 17:00:41,724 autoreload 13688 2960 Watching for file changes with StatReloader
+INFO 2025-11-23 17:00:51,936 autoreload 13688 2960 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 17:00:54,265 autoreload 26336 15944 Watching for file changes with StatReloader
+INFO 2025-11-23 17:02:05,865 autoreload 25848 836 Watching for file changes with StatReloader
+INFO 2025-11-23 17:04:05,199 autoreload 14356 24860 Watching for file changes with StatReloader
+INFO 2025-11-23 17:07:33,762 autoreload 24900 1184 Watching for file changes with StatReloader
+WARNING 2025-11-23 17:09:05,024 middleware_debug 24900 1000 403 detected on /api/recommendations/analyze-pdf/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3000', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3000', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3000/ai-suggestions', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'multipart/form-data; boundary=----WebKitFormBoundaryoJQ93D2hKU0PnqPg', 'CONTENT_LENGTH': '2269', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:09:05,025 log 24900 1000 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 17:10:28,991 autoreload 26184 13380 Watching for file changes with StatReloader
+WARNING 2025-11-23 17:11:07,396 middleware_debug 26184 5136 403 detected on /api/recommendations/analyze-pdf/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3000', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3000', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3000/ai-suggestions', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'multipart/form-data; boundary=----WebKitFormBoundaryxsdZuviJZ3bzXYrP', 'CONTENT_LENGTH': '2269', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:11:07,396 log 26184 5136 Forbidden: /api/recommendations/analyze-pdf/
+INFO 2025-11-23 17:13:04,177 autoreload 26184 13380 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 17:13:06,074 autoreload 908 8312 Watching for file changes with StatReloader
+INFO 2025-11-23 17:22:59,088 autoreload 908 8312 C:\Users\lokes\final\project\backend\recommendations\views_pdf.py changed, reloading.
+INFO 2025-11-23 17:23:01,615 autoreload 26504 23256 Watching for file changes with StatReloader
+INFO 2025-11-23 17:23:28,255 autoreload 7856 21388 Watching for file changes with StatReloader
+INFO 2025-11-23 17:24:37,235 views_pdf 26504 19812 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:3001, content_length=450, content_type=multipart/form-data; boundary=------------------------LeNdQwTFrCxKs1qcIH8Pf1
+WARNING 2025-11-23 17:24:37,236 _utils 26504 19812 incorrect startxref pointer(3)
+INFO 2025-11-23 17:26:38,279 autoreload 4292 13832 Watching for file changes with StatReloader
+INFO 2025-11-23 17:28:36,217 autoreload 10832 9184 Watching for file changes with StatReloader
+INFO 2025-11-23 17:29:26,502 views_pdf 26504 15160 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundarya0h6n9rumd7RTeL9
+WARNING 2025-11-23 17:29:39,921 middleware_debug 26504 10012 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '71', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:39,921 log 26504 10012 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:39,968 middleware_debug 26504 23020 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:39,969 log 26504 23020 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:45,283 middleware_debug 26504 944 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:45,284 log 26504 944 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:46,191 middleware_debug 26504 12872 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:46,191 log 26504 12872 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:46,595 middleware_debug 26504 20916 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:46,595 log 26504 20916 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:47,325 middleware_debug 26504 16716 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:47,326 log 26504 16716 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:29:57,698 middleware_debug 26504 23364 403 detected on /api/auth/logout/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/dashboard', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '2', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:57,699 log 26504 23364 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 17:29:59,628 middleware_debug 26504 12144 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:29:59,629 log 26504 12144 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:30:02,718 middleware_debug 26504 16260 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:30:02,718 log 26504 16260 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:30:03,368 middleware_debug 26504 22364 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:30:03,368 log 26504 22364 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:30:03,502 middleware_debug 26504 15136 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:30:03,503 log 26504 15136 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:30:03,735 middleware_debug 26504 9924 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:30:03,736 log 26504 9924 Forbidden: /api/auth/login/
+INFO 2025-11-23 17:31:23,271 autoreload 10832 9184 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:31:23,378 autoreload 4292 13832 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:31:23,503 autoreload 26504 23256 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:31:25,801 autoreload 19108 21224 Watching for file changes with StatReloader
+INFO 2025-11-23 17:31:26,507 autoreload 25888 14796 Watching for file changes with StatReloader
+INFO 2025-11-23 17:31:26,818 autoreload 23636 25072 Watching for file changes with StatReloader
+INFO 2025-11-23 17:31:41,112 autoreload 15660 20120 Watching for file changes with StatReloader
+WARNING 2025-11-23 17:32:07,876 middleware_debug 23636 25732 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:32:07,877 log 23636 25732 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:32:08,770 middleware_debug 23636 6252 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:32:08,770 log 23636 6252 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:32:09,527 middleware_debug 23636 12960 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:32:09,528 log 23636 12960 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:32:12,993 middleware_debug 23636 21272 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3001', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3001', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3001/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:32:12,994 log 23636 21272 Forbidden: /api/auth/login/
+INFO 2025-11-23 17:33:19,099 autoreload 17780 2636 Watching for file changes with StatReloader
+WARNING 2025-11-23 17:34:04,333 log 23636 26140 Not Found: /favicon.ico
+INFO 2025-11-23 17:34:10,192 views_pdf 23636 21076 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundaryoyg7qnltVjBxSX7A
+WARNING 2025-11-23 17:34:40,829 middleware_debug 23636 22792 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '71', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:34:40,830 log 23636 22792 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:34:40,865 middleware_debug 23636 1132 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:34:40,865 log 23636 1132 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:34:45,812 middleware_debug 23636 26100 403 detected on /api/auth/logout/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '2', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:34:45,812 log 23636 26100 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 17:34:54,506 middleware_debug 23636 1872 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:34:54,507 log 23636 1872 Forbidden: /api/auth/login/
+INFO 2025-11-23 17:38:42,442 autoreload 23636 25072 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:38:42,637 autoreload 17780 2636 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:38:43,131 autoreload 19108 21224 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:38:43,155 autoreload 15660 20120 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:38:43,862 autoreload 25888 14796 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:38:46,710 autoreload 12556 5092 Watching for file changes with StatReloader
+INFO 2025-11-23 17:38:47,144 autoreload 14940 12356 Watching for file changes with StatReloader
+INFO 2025-11-23 17:38:47,145 autoreload 25140 8484 Watching for file changes with StatReloader
+INFO 2025-11-23 17:38:47,397 autoreload 8548 7788 Watching for file changes with StatReloader
+INFO 2025-11-23 17:38:48,306 autoreload 4860 1252 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:37,002 autoreload 17788 22672 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:43,464 autoreload 25140 8484 C:\Users\lokes\final\project\backend\eco_api\urls.py changed, reloading.
+INFO 2025-11-23 17:39:43,592 autoreload 8548 7788 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 17:39:44,269 autoreload 4860 1252 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:39:44,454 autoreload 12556 5092 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 17:39:45,088 autoreload 14940 12356 C:\Users\lokes\final\project\backend\eco_api\views_diagnostics.py changed, reloading.
+INFO 2025-11-23 17:39:48,833 autoreload 25200 12440 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:49,261 autoreload 25472 22360 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:49,283 autoreload 22904 17312 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:49,511 autoreload 23648 26504 Watching for file changes with StatReloader
+INFO 2025-11-23 17:39:50,183 autoreload 8392 2800 Watching for file changes with StatReloader
+WARNING 2025-11-23 17:40:40,596 log 22904 4256 Not Found: /main.9a0de2beeaf98c00786a.hot-update.json
+INFO 2025-11-23 17:40:53,891 views_pdf 22904 2408 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundary4Z2uIrLgd1GDe46M
+WARNING 2025-11-23 17:41:04,834 middleware_debug 22904 16240 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '71', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:04,836 log 22904 16240 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:41:04,884 middleware_debug 22904 22864 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:04,885 log 22904 22864 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:41:07,742 middleware_debug 22904 2000 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:07,744 log 22904 2000 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:41:12,520 middleware_debug 22904 21884 403 detected on /api/auth/logout/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '2', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:12,521 log 22904 21884 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 17:41:20,404 middleware_debug 22904 23612 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:20,406 log 22904 23612 Forbidden: /api/auth/login/
+WARNING 2025-11-23 17:41:46,631 middleware_debug 22904 7892 403 detected on /api/auth/register/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/signup', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '117', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:41:46,636 log 22904 7892 Forbidden: /api/auth/register/
+INFO 2025-11-23 17:47:29,965 views 22904 26620 UserLoginView POST received: remote=127.0.0.1, origin=None, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': '3UkIrALZlQ3bZeOmCChO766rR8xUL5M5', 'HTTP_REFERER': None}
+WARNING 2025-11-23 17:47:30,478 log 22904 26620 Bad Request: /api/auth/login/
+INFO 2025-11-23 17:52:38,575 autoreload 19148 12416 Watching for file changes with StatReloader
+INFO 2025-11-23 17:53:44,248 views_pdf 22904 5144 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=235686, content_type=multipart/form-data; boundary=----WebKitFormBoundaryDVDh825qKF5QKAn3
+INFO 2025-11-23 17:53:55,334 views_pdf 22904 20588 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundary5yASQ0WQBpB0nVaU
+WARNING 2025-11-23 17:54:02,257 middleware_debug 22904 2256 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '71', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:54:02,257 log 22904 2256 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:54:02,307 middleware_debug 22904 21196 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:54:02,307 log 22904 21196 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:54:07,468 middleware_debug 22904 26700 403 detected on /api/simulations/simulate/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '155', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:54:07,470 log 22904 26700 Forbidden: /api/simulations/simulate/
+WARNING 2025-11-23 17:54:16,582 middleware_debug 22904 27248 403 detected on /api/auth/logout/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/what-if', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '2', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:54:16,583 log 22904 27248 Forbidden: /api/auth/logout/
+WARNING 2025-11-23 17:54:23,096 middleware_debug 22904 25296 403 detected on /api/auth/login/; status=403; meta={'HTTP_X_FORWARDED_HOST': 'localhost:3002', 'HTTP_X_FORWARDED_PROTO': 'http', 'HTTP_X_FORWARDED_PORT': '3002', 'HTTP_X_FORWARDED_FOR': '127.0.0.1', 'HTTP_COOKIE': 'csrftoken=7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU; sessionid=bfqr20qsled1dyip8jtbfm3qrvzl4xqo', 'HTTP_ACCEPT_LANGUAGE': 'en-GB,en-US;q=0.9,en;q=0.8,te;q=0.7', 'HTTP_ACCEPT_ENCODING': 'gzip, deflate, br, zstd', 'HTTP_REFERER': 'http://localhost:3002/login', 'HTTP_SEC_FETCH_DEST': 'empty', 'HTTP_SEC_FETCH_MODE': 'cors', 'HTTP_SEC_FETCH_SITE': 'same-origin', 'HTTP_ORIGIN': 'http://localhost:8000/', 'HTTP_SEC_CH_UA_MOBILE': '?0', 'HTTP_SEC_CH_UA': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"', 'HTTP_ACCEPT': 'application/json, text/plain, */*', 'HTTP_USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_SEC_CH_UA_PLATFORM': '"Windows"', 'HTTP_CONNECTION': 'close', 'HTTP_HOST': 'localhost:8000', 'CONTENT_TYPE': 'application/json', 'CONTENT_LENGTH': '47', 'REMOTE_ADDR': '127.0.0.1', 'REQUEST_METHOD': 'POST'}
+WARNING 2025-11-23 17:54:23,096 log 22904 25296 Forbidden: /api/auth/login/
+INFO 2025-11-23 17:56:06,147 autoreload 23648 26504 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:06,558 autoreload 25472 22360 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:06,641 autoreload 22904 17312 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:07,131 autoreload 25200 12440 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:07,234 autoreload 19148 12416 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:07,312 autoreload 8392 2800 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:11,915 autoreload 1512 22432 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:11,978 autoreload 19864 21192 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:12,197 autoreload 4176 2152 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:12,396 autoreload 24900 21796 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:12,592 autoreload 5768 18736 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:13,537 autoreload 17840 11612 Watching for file changes with StatReloader
+INFO 2025-11-23 17:56:42,254 autoreload 19864 21192 C:\Users\lokes\final\project\backend\eco_api\settings.py changed, reloading.
+INFO 2025-11-23 17:56:46,749 autoreload 19996 27496 Watching for file changes with StatReloader
+INFO 2025-11-23 17:57:14,708 autoreload 16908 24412 Watching for file changes with StatReloader
+INFO 2025-11-23 17:58:02,450 views 24900 14892 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': 'oJdlD5pjCNllr4bK8S1cLMbEFO5hxF6O', 'HTTP_REFERER': None}
+WARNING 2025-11-23 17:58:02,910 log 24900 14892 Bad Request: /api/auth/login/
+INFO 2025-11-23 17:59:40,591 autoreload 23276 19732 Watching for file changes with StatReloader
+INFO 2025-11-23 18:01:28,442 views_pdf 17840 10592 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundarym2HCe3rlWyx3imAt
+INFO 2025-11-23 18:01:43,835 views 17840 15952 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:01:45,540 views 17840 2968 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': '7U4HiFNPyl4sOWPsaWGWi32sFQZ8u9iU', 'HTTP_REFERER': 'http://localhost:3001/login'}
+INFO 2025-11-23 18:01:48,818 views 17840 15792 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:01:50,049 views 17840 4204 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': '0D46dh9lAcBtDCpY2g9h2n92Dnn4X90o', 'HTTP_REFERER': 'http://localhost:3001/login'}
+INFO 2025-11-23 18:02:47,811 views_pdf 17840 26880 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundaryrmXzVba2E7GdC3rH
+INFO 2025-11-23 18:04:18,116 views 17840 27220 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:04:19,925 views 17840 23280 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': 'twodBUXlTk0tQ8yAS5POwkmdfi3fEYp5', 'HTTP_REFERER': 'http://localhost:3001/login'}
+INFO 2025-11-23 18:04:24,757 views 17840 26740 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:04:32,921 views 17840 25268 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=53, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': 'Kw1hZaA4tnuJUWq5wHgk7dFF15IEbB3r', 'HTTP_REFERER': 'http://localhost:3001/login'}
+WARNING 2025-11-23 18:04:33,487 log 17840 25268 Bad Request: /api/auth/login/
+INFO 2025-11-23 18:04:58,939 views 17840 24116 UserRegistrationView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=117
+INFO 2025-11-23 18:09:15,769 autoreload 23276 19732 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:09:15,790 autoreload 17840 11612 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:09:16,247 autoreload 19996 27496 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:09:16,657 autoreload 1512 22432 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:09:18,543 autoreload 6188 10012 Watching for file changes with StatReloader
+INFO 2025-11-23 18:09:19,243 autoreload 24412 16908 Watching for file changes with StatReloader
+INFO 2025-11-23 18:09:19,821 autoreload 24692 26836 Watching for file changes with StatReloader
+INFO 2025-11-23 18:09:20,840 autoreload 26904 8516 Watching for file changes with StatReloader
+INFO 2025-11-23 18:09:34,190 autoreload 6188 10012 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 18:09:34,659 autoreload 24412 16908 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 18:09:36,791 autoreload 17936 5608 Watching for file changes with StatReloader
+INFO 2025-11-23 18:09:37,140 autoreload 21720 16932 Watching for file changes with StatReloader
+INFO 2025-11-23 18:10:52,838 autoreload 21720 16932 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:10:52,920 autoreload 26904 8516 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 18:10:53,652 autoreload 24692 26836 C:\Users\lokes\final\project\backend\users\views.py changed, reloading.
+INFO 2025-11-23 18:10:54,171 autoreload 17936 5608 C:\Users\lokes\final\project\backend\users\urls.py changed, reloading.
+INFO 2025-11-23 18:10:56,655 autoreload 9288 19388 Watching for file changes with StatReloader
+INFO 2025-11-23 18:10:57,588 autoreload 16764 7976 Watching for file changes with StatReloader
+INFO 2025-11-23 18:10:57,606 autoreload 20696 27248 Watching for file changes with StatReloader
+INFO 2025-11-23 18:10:58,112 autoreload 6080 2696 Watching for file changes with StatReloader
+WARNING 2025-11-23 18:17:44,796 log 6080 20244 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 18:17:44,836 log 6080 11792 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 18:17:54,590 views 6080 23764 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': 'Kw1hZaA4tnuJUWq5wHgk7dFF15IEbB3r', 'HTTP_REFERER': 'http://localhost:3001/login'}
+INFO 2025-11-23 18:18:06,754 views_pdf 6080 21160 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundary4SMKTbzAB6Xwin7H
+INFO 2025-11-23 18:18:12,536 views 6080 26788 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+WARNING 2025-11-23 18:19:51,526 log 6080 20520 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 18:19:51,891 log 6080 17628 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 18:19:56,126 views 6080 18884 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': None, 'HTTP_REFERER': 'http://localhost:3001/login'}
+INFO 2025-11-23 18:20:02,460 views_pdf 6080 27032 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundaryN4LAUdwRryCbR013
+INFO 2025-11-23 18:20:23,035 views 6080 27400 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:20:42,992 views 6080 14964 UserRegistrationView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=117
+WARNING 2025-11-23 18:20:43,081 log 6080 14964 Bad Request: /api/auth/register/
+INFO 2025-11-23 18:20:49,811 views 6080 27424 UserRegistrationView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=118
+INFO 2025-11-23 18:22:41,401 autoreload 9444 4500 Watching for file changes with StatReloader
+WARNING 2025-11-23 18:23:15,027 log 9444 17832 Unauthorized: /api/auth/profile/
+WARNING 2025-11-23 18:23:15,081 log 9444 3764 Not Found: /favicon.ico
+WARNING 2025-11-23 18:23:15,172 log 9444 2540 Unauthorized: /api/auth/profile/
+INFO 2025-11-23 18:23:18,630 views 9444 21428 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': None, 'HTTP_REFERER': 'http://localhost:3000/login'}
+INFO 2025-11-23 18:23:34,556 views_pdf 9444 21488 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=625476, content_type=multipart/form-data; boundary=----WebKitFormBoundaryONQmobZXaE1JqLj1
+INFO 2025-11-23 18:23:54,896 views_pdf 9444 23396 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=8196, content_type=multipart/form-data; boundary=----WebKitFormBoundaryhKftuQi8czvF8sLy
+INFO 2025-11-23 18:34:28,496 views_pdf 9444 21344 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=3230, content_type=multipart/form-data; boundary=----WebKitFormBoundary6ZVzBFylIBpFHgQi
+INFO 2025-11-23 18:35:05,207 views_pdf 9444 6788 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=3592, content_type=multipart/form-data; boundary=----WebKitFormBoundary5dMwT8XIAwAcl3lo
+INFO 2025-11-23 18:39:51,104 views_pdf 9444 12504 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundarydMGP7vopzWbSFvHk
+INFO 2025-11-23 18:44:53,503 views 9444 20676 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-23 18:44:57,571 views 9444 23024 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYzOTA1OTk5LCJpYXQiOjE3NjM5MDIzOTksImp0aSI6ImMwNGZhMDQ0NGI1YzRlNjliODYyY2I0ZjU0ZTMzNzU3IiwidXNlcl9pZCI6OH0.wBMX9RZtz3__mTXM21jcV83FhuvfsVYz8AgQ_eyYmmo', 'HTTP_X_CSRFTOKEN': None, 'HTTP_REFERER': 'http://localhost:3000/login'}
+INFO 2025-11-23 18:53:12,706 views_pdf 9444 23572 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundaryZDCfafK6ydSFKNN4
+INFO 2025-11-23 18:55:50,133 views_pdf 9444 11576 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundaryL3AexQgRdgFBzpTA
+INFO 2025-11-24 11:21:07,919 autoreload 20132 29200 Watching for file changes with StatReloader
+WARNING 2025-11-24 11:22:02,411 log 20132 17436 Unauthorized: /api/auth/profile/
+WARNING 2025-11-24 11:22:02,505 log 20132 7624 Not Found: /favicon.ico
+WARNING 2025-11-24 11:22:02,535 log 20132 1176 Unauthorized: /api/auth/profile/
+INFO 2025-11-24 11:22:20,768 views 20132 6656 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': None, 'HTTP_REFERER': 'http://localhost:3000/login'}
+INFO 2025-11-24 11:35:01,395 views_pdf 20132 28644 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundaryjZCHf1MAKeRrWogc
+INFO 2025-11-27 12:10:03,781 autoreload 27500 17468 Watching for file changes with StatReloader
+WARNING 2025-11-27 12:12:24,681 log 27500 18884 Not Found: /favicon.ico
+INFO 2025-11-27 12:12:49,341 views_pdf 27500 18792 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundaryFKu0SxmYOkzDIfx4
+INFO 2025-11-27 12:14:50,435 views_pdf 27500 25612 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundary6F6BSBNgBULM7JP4
+INFO 2025-11-27 12:25:06,477 views 27500 32192 UserLogoutView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json
+INFO 2025-11-27 12:25:15,053 views 27500 16604 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': None, 'HTTP_REFERER': 'http://localhost:3000/login'}
+INFO 2025-11-27 12:26:21,345 views_pdf 27500 14780 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundaryAhgQMbXtcbGwlAkB
+INFO 2025-11-27 12:28:09,313 views_pdf 27500 17036 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2269, content_type=multipart/form-data; boundary=----WebKitFormBoundary0ymwLv6TqgqOr1aB
+INFO 2025-11-27 12:29:24,658 views_pdf 27500 10460 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2255, content_type=multipart/form-data; boundary=----WebKitFormBoundaryypVvgr7jvSgy6TH3
+WARNING 2025-11-27 12:39:04,001 log 27500 15644 Not Found: /favicon.ico
+INFO 2025-11-27 12:43:10,773 views_pdf 27500 20236 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=2255, content_type=multipart/form-data; boundary=----WebKitFormBoundaryiXXACmMzBzPtES14
+INFO 2025-12-15 22:41:00,208 autoreload 20540 19908 Watching for file changes with StatReloader
+WARNING 2025-12-15 22:43:00,177 log 20540 18576 Unauthorized: /api/auth/profile/
+WARNING 2025-12-15 22:43:00,351 log 20540 12772 Unauthorized: /api/auth/profile/
+WARNING 2025-12-15 22:43:00,433 log 20540 11808 Not Found: /favicon.ico
+INFO 2025-12-15 22:43:44,372 views 20540 2076 UserLoginView POST received: remote=127.0.0.1, origin=http://localhost:8000/, content_type=application/json, content_length=47, headers={'HTTP_AUTHORIZATION': None, 'HTTP_X_CSRFTOKEN': 'H9h7AyDcb2fzaFIiOdG5WWmMVLeDkWPY', 'HTTP_REFERER': 'http://localhost:3000/login'}
+INFO 2025-12-15 22:44:06,459 views_pdf 20540 21220 PDFAnalysisView request received: method=POST, remote=127.0.0.1, origin=http://localhost:8000/, content_length=6299, content_type=multipart/form-data; boundary=----WebKitFormBoundaryUs9BugaKpuxpjd9Z

@@ -1,4 +1,4 @@
-# EcoMSME AI - Environmental Impact Tracking Platform
+# ECOPULSE - Environmental Impact Tracking Platform
 
 A full-stack web application to help Micro, Small, and Medium Enterprises (MSMEs) track, analyze, and reduce their environmental impact using AI, NLP, and "What-if" simulations.
 
@@ -37,7 +37,7 @@ A full-stack web application to help Micro, Small, and Medium Enterprises (MSMEs
 ## 📁 Project Structure
 
 ```
-EcoMSME/
+ECOPULSE/
 ├── backend/
 │   ├── eco_api/              # Django REST API
 │   ├── nlp_module/           # AI/NLP processing
@@ -57,7 +57,7 @@ EcoMSME/
 │   ├── docker-compose.yml
 │   └── Dockerfile
 ├── .env.example
-└── README.md
+	└── README.md
 ```
 
 ## 🚀 Quick Start
@@ -98,7 +98,7 @@ Copy `.env.example` to `.env` and configure:
 # Django
 SECRET_KEY=your-secret-key
 DEBUG=True
-DATABASE_URL=postgresql://user:pass@localhost:5432/ecomsme
+DATABASE_URL=postgresql://user:pass@localhost:5432/ecopulse
 
 # AWS S3
 AWS_ACCESS_KEY_ID=your-access-key
@@ -147,4 +147,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🆘 Support
 
-For support, email support@ecomsme.ai or create an issue in the repository. 
+For support, email support@ecopulse.ai or create an issue in the repository. 

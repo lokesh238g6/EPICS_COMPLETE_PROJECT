@@ -1,59 +1,91 @@
 import axios from 'axios';
 
+// Extract csrftoken cookie value
+function getCsrfToken() {
+  try {
+    const m = document.cookie.match(/(?:^|; )csrftoken=([^;]+)/);
+    return m ? decodeURIComponent(m[1]) : null;
+  } catch (e) { return null; }
+}
+
 // Create axios instance
 const api = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:8000/api',
+  // Use explicit REACT_APP_API_URL to override in production; default to relative '/api' so
+  // the dev server proxy (package.json "proxy") can forward requests and avoid CORS issues.
+  baseURL: process.env.REACT_APP_API_URL || '/api',
   headers: {
     'Content-Type': 'application/json',
   },
+  // Send cookies (sessionid) and other credentials to the API so cookie-based auth works.
+  // This is required when backend uses session cookies or SameSite settings.
+  withCredentials: true,
 });
 
-// Request interceptor to add auth token
-api.interceptors.request.use(
-  (config) => {
-    const token = localStorage.getItem('access_token');
+// Simplified request interceptor (no auth token)
+api.interceptors.request.use((config) => {
+  // Authorization bearer token (if present)
+  try {
+    const token = sessionStorage.getItem('access_token');
     if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
+      config.headers = config.headers || {};
+      config.headers['Authorization'] = `Bearer ${token}`;
+      if (process.env.NODE_ENV !== 'production') {
+        console.debug('[api] Authorization', token.slice(0,8) + '...');
+      }
     }
-    return config;
-  },
-  (error) => {
-    return Promise.reject(error);
-  }
-);
+  } catch {}
 
-// Response interceptor to handle token refresh
+  // Attach CSRF token for mutating requests when cookie available
+  try {
+    if (config.method && /^(post|put|patch|delete)$/i.test(config.method)) {
+      const csrf = getCsrfToken();
+      if (csrf) {
+        config.headers = config.headers || {};
+        config.headers['X-CSRFToken'] = csrf;
+      }
+    }
+  } catch {}
+  return config;
+}, (error) => Promise.reject(error));
+
+// Simplified response interceptor (no token refresh)
 api.interceptors.response.use(
   (response) => response,
-  async (error) => {
+  (error) => {
+    // Log detailed errors for debugging auth issues
+    try {
+      const status = error?.response?.status;
+      const url = error?.config?.url;
+      console.error('[api] Error', status, url, error?.response?.data || error.message);
+    } catch (e) {
+      console.error('[api] Response error', error.message);
+    }
+
     const originalRequest = error.config;
-
-    if (error.response?.status === 401 && !originalRequest._retry) {
+    // If we get a 401 and haven't retried yet, attempt refresh
+    if (error.response && error.response.status === 401 && !originalRequest._retry) {
       originalRequest._retry = true;
-
       try {
-        const refreshToken = localStorage.getItem('refresh_token');
-        if (refreshToken) {
-          const response = await axios.post(`${process.env.REACT_APP_API_URL || 'http://localhost:8000/api'}/auth/token/refresh/`, {
-            refresh: refreshToken,
+        const refresh = sessionStorage.getItem('refresh_token');
+        if (refresh) {
+          // attempt token refresh
+          return api.post('/auth/token/refresh/', { refresh }).then(res => {
+            const newAccess = res.data.access || res.data.tokens?.access || null;
+            if (newAccess) {
+              sessionStorage.setItem('access_token', newAccess);
+              // update header for future requests
+              api.defaults.headers.common['Authorization'] = `Bearer ${newAccess}`;
+              originalRequest.headers['Authorization'] = `Bearer ${newAccess}`;
+            }
+            return api(originalRequest);
+          }).catch(refreshErr => {
+            // Refresh failed - clear stored tokens
+            try { sessionStorage.removeItem('access_token'); sessionStorage.removeItem('refresh_token'); sessionStorage.removeItem('user'); } catch (e) {}
+            return Promise.reject(refreshErr);
           });
-          
-          const { access } = response.data;
-          localStorage.setItem('access_token', access);
-          
-          originalRequest.headers.Authorization = `Bearer ${access}`;
-          return api(originalRequest);
         }
-      } catch (refreshError) {
-        // Clear auth data and redirect to login
-        localStorage.removeItem('access_token');
-        localStorage.removeItem('refresh_token');
-        localStorage.removeItem('user_data');
-        
-        // Only redirect if we're not already on login page
-        if (window.location.pathname !== '/login') {
-          window.location.href = '/login';
-        }
+      } catch (e) {
+        // ignore and fall through to reject
       }
     }
 
@@ -61,49 +93,40 @@ api.interceptors.response.use(
   }
 );
 
-// Auth API
+// Mock Auth API
 export const authAPI = {
-  // Use standard JWT token endpoint for login
-  login: async (credentials) => {
-    try {
-      console.log('Attempting login with credentials:', { username: credentials.username });
-      const response = await api.post('/auth/token/', credentials);
-      console.log('Login response:', response.data);
-      // Transform the response to match expected format
-      return {
-        user: { username: credentials.username },
-        tokens: {
-          access: response.data.access,
-          refresh: response.data.refresh
-        }
-      };
-    } catch (error) {
-      console.error('Login API error:', error.response?.data || error.message);
-      throw error;
-    }
+  // Login - posts username/password to backend
+  login: async (payload) => {
+    return api.post('/auth/login/', payload).then(res => res.data);
   },
-  register: (userData) => api.post('/auth/register/', userData).then(res => res.data),
-  logout: (data) => api.post('/auth/logout/', data).then(res => res.data),
-  refreshToken: (data) => api.post('/auth/token/refresh/', data).then(res => res.data),
-  getProfile: async () => {
-    try {
-      const response = await api.get('/auth/profile/');
-      console.log('Profile response:', response.data);
-      return response.data;
-    } catch (error) {
-      console.error('Get profile error:', error.response?.data || error.message);
-      throw error;
-    }
+
+  // Register - create a new user
+  register: async (payload) => {
+    return api.post('/auth/register/', payload).then(res => res.data);
   },
-  updateProfile: (profileData) => api.patch('/auth/profile/', profileData).then(res => res.data),
-  changePassword: (passwordData) => api.post('/auth/change-password/', passwordData).then(res => res.data),
-  getDashboardData: () => api.get('/auth/dashboard/').then(res => res.data),
+
+  // Logout - optional pass refresh token for blacklist
+  logout: async (payload) => {
+    return api.post('/auth/logout/', payload).then(res => res.data);
+  },
+
+  // Refresh token
+  refreshToken: async (payload) => {
+    return api.post('/auth/token/refresh/', payload).then(res => res.data);
+  },
+
+  // Profile functions
+  getProfile: async () => api.get('/auth/profile/').then(res => res.data),
+  updateProfile: async (payload) => api.put('/auth/profile/', payload).then(res => res.data),
+  changePassword: async (payload) => api.post('/auth/change-password/', payload).then(res => res.data),
+  getDashboardData: async () => api.get('/auth/dashboard/').then(res => res.data),
 };
 
 // Invoice API
 export const invoiceAPI = {
   upload: (formData) => api.post('/invoices/upload/', formData, {
-    headers: { 'Content-Type': 'multipart/form-data' }
+    headers: { 'Content-Type': 'multipart/form-data' },
+    withCredentials: true,
   }).then(res => res.data),
   getAll: (params) => api.get('/invoices/', { params }).then(res => res.data),
   getById: (id) => api.get(`/invoices/${id}/`).then(res => res.data),
@@ -130,17 +153,26 @@ export const recommendationsAPI = {
   getByCategory: (category) => api.get(`/recommendations/${category}/`).then(res => res.data),
   markAsImplemented: (id) => api.post(`/recommendations/${id}/implement/`).then(res => res.data),
   getPriority: () => api.get('/recommendations/priority/').then(res => res.data),
-  analyzePDF: (formData) => api.post('/recommendations/analyze-pdf/', formData, {
-    headers: { 'Content-Type': 'multipart/form-data' }
-  }).then(res => res.data),
+  analyzePDF: (formData) => {
+    // Use real backend API for PDF analysis
+    console.log('Using real backend API for PDF analysis');
+    return api.post('/recommendations/analyze-pdf/', formData, {
+      headers: { 'Content-Type': 'multipart/form-data' },
+      withCredentials: true,
+    }).then(res => res.data);
+  },
 };
 
-// Simulations API
+// Simulations API (aligned with backend endpoints)
 export const simulationsAPI = {
-  runWhatIf: (scenario) => api.post('/simulations/what-if/', scenario).then(res => res.data),
-  getScenarios: () => api.get('/simulations/scenarios/').then(res => res.data),
-  saveScenario: (scenario) => api.post('/simulations/save/', scenario).then(res => res.data),
-  getHistory: () => api.get('/simulations/history/').then(res => res.data),
+  list: () => api.get('/simulations/').then(res => res.data),
+  get: (id) => api.get(`/simulations/${id}/`).then(res => res.data),
+  create: (payload) => api.post('/simulations/create/', payload).then(res => res.data),
+  update: (id, payload) => api.put(`/simulations/${id}/`, payload).then(res => res.data),
+  remove: (id) => api.delete(`/simulations/${id}/`).then(res => res.data),
+  run: (id) => api.post(`/simulations/${id}/run/`).then(res => res.data),
+  getResults: (id) => api.get(`/simulations/${id}/results/`).then(res => res.data),
+  getTemplates: () => api.get('/simulations/templates/').then(res => res.data),
 };
 
 export default api;

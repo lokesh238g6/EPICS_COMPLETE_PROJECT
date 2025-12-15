@@ -1,21 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../hooks/useAuth';
-import AuthDebug from '../components/AuthDebug';
-import { 
-  Leaf, 
-  TrendingUp, 
-  Lightbulb, 
-  Calculator, 
-  Upload, 
+import {
+  Leaf,
+  TrendingUp,
+  Lightbulb,
+  Calculator,
+  Upload,
   BarChart3,
   ArrowRight,
   CheckCircle
 } from 'lucide-react';
 
 const HomePage = () => {
-  const { isAuthenticated } = useAuth();
-
   const features = [
     {
       icon: Upload,
@@ -50,11 +46,6 @@ const HomePage = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Debug Component - Remove in production */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-        <AuthDebug />
-      </div>
-
       {/* Navigation */}
       <nav className="bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -62,33 +53,16 @@ const HomePage = () => {
             <div className="flex items-center">
               <div className="flex-shrink-0 flex items-center">
                 <Leaf className="h-8 w-8 text-primary-600" />
-                <span className="ml-2 text-xl font-bold text-gray-900">EcoMSME AI</span>
+                <span className="ml-2 text-xl font-bold text-gray-900">ECOPULSE</span>
               </div>
             </div>
             <div className="flex items-center space-x-4">
-              {isAuthenticated ? (
-                <Link
-                  to="/dashboard"
-                  className="btn btn-primary"
-                >
-                  Go to Dashboard
-                </Link>
-              ) : (
-                <>
-                  <Link
-                    to="/login"
-                    className="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium"
-                  >
-                    Sign in
-                  </Link>
-                  <Link
-                    to="/register"
-                    className="btn btn-primary"
-                  >
-                    Get Started
-                  </Link>
-                </>
-              )}
+              <Link
+                to="/dashboard"
+                className="btn btn-primary"
+              >
+                Go to Dashboard
+              </Link>
             </div>
           </div>
         </div>
@@ -106,31 +80,13 @@ const HomePage = () => {
               Help your MSME reduce carbon footprint, optimize sustainability practices, and make data-driven environmental decisions with our intelligent platform.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              {isAuthenticated ? (
-                <Link
-                  to="/dashboard"
-                  className="btn btn-primary btn-lg"
-                >
-                  Go to Dashboard
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              ) : (
-                <>
-                  <Link
-                    to="/register"
-                    className="btn btn-primary btn-lg"
-                  >
-                    Start Free Trial
-                    <ArrowRight className="ml-2 h-5 w-5" />
-                  </Link>
-                  <Link
-                    to="/login"
-                    className="btn btn-outline btn-lg"
-                  >
-                    Sign In
-                  </Link>
-                </>
-              )}
+              <Link
+                to="/dashboard"
+                className="btn btn-primary btn-lg"
+              >
+                Go to Dashboard
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
             </div>
           </div>
         </div>
@@ -174,7 +130,7 @@ const HomePage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Why choose EcoMSME AI?
+                Why choose ECOPULSE?
               </h2>
               <p className="text-lg text-gray-600 mb-8">
                 Join thousands of MSMEs who are already reducing their environmental impact and improving their bottom line with our platform.
@@ -224,35 +180,17 @@ const HomePage = () => {
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready to start your sustainability journey?
           </h2>
-          <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of MSMEs who are already making a difference with EcoMSME AI.
+              <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+            Join thousands of MSMEs who are already making a difference with ECOPULSE.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            {isAuthenticated ? (
-              <Link
-                to="/dashboard"
-                className="btn bg-white text-primary-600 hover:bg-gray-100 btn-lg"
-              >
-                Go to Dashboard
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-            ) : (
-              <>
-                <Link
-                  to="/register"
-                  className="btn bg-white text-primary-600 hover:bg-gray-100 btn-lg"
-                >
-                  Start Free Trial
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-                <Link
-                  to="/login"
-                  className="btn btn-outline border-white text-white hover:bg-white hover:text-primary-600 btn-lg"
-                >
-                  Sign In
-                </Link>
-              </>
-            )}
+            <Link
+              to="/dashboard"
+              className="btn bg-white text-primary-600 hover:bg-gray-100 btn-lg"
+            >
+              Go to Dashboard
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </Link>
           </div>
         </div>
       </div>
@@ -264,7 +202,7 @@ const HomePage = () => {
             <div>
               <div className="flex items-center mb-4">
                 <Leaf className="h-8 w-8 text-primary-400" />
-                <span className="ml-2 text-xl font-bold">EcoMSME AI</span>
+                <span className="ml-2 text-xl font-bold">ECOPULSE</span>
               </div>
               <p className="text-gray-400">
                 Empowering MSMEs to track, analyze, and reduce their environmental impact through AI-powered insights.
@@ -282,24 +220,24 @@ const HomePage = () => {
             <div>
               <h3 className="text-lg font-semibold mb-4">Company</h3>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="#" className="hover:text-white">About Us</a></li>
-                <li><a href="#" className="hover:text-white">Contact</a></li>
-                <li><a href="#" className="hover:text-white">Privacy Policy</a></li>
-                <li><a href="#" className="hover:text-white">Terms of Service</a></li>
+                <li><span className="hover:text-white cursor-default">About Us</span></li>
+                <li><span className="hover:text-white cursor-default">Contact</span></li>
+                <li><span className="hover:text-white cursor-default">Privacy Policy</span></li>
+                <li><span className="hover:text-white cursor-default">Terms of Service</span></li>
               </ul>
             </div>
             <div>
               <h3 className="text-lg font-semibold mb-4">Support</h3>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="#" className="hover:text-white">Help Center</a></li>
-                <li><a href="#" className="hover:text-white">Documentation</a></li>
-                <li><a href="#" className="hover:text-white">API Reference</a></li>
-                <li><a href="#" className="hover:text-white">Status</a></li>
+                <li><span className="hover:text-white cursor-default">Help Center</span></li>
+                <li><span className="hover:text-white cursor-default">Documentation</span></li>
+                <li><span className="hover:text-white cursor-default">API Reference</span></li>
+                <li><span className="hover:text-white cursor-default">Status</span></li>
               </ul>
             </div>
           </div>
-          <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 EcoMSME AI. All rights reserved.</p>
+            <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+            <p>&copy; 2024 ECOPULSE. All rights reserved.</p>
           </div>
         </div>
       </footer>

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Chart from 'chart.js/auto';
 import { analyticsAPI } from '../services/api';
+import { Link } from 'react-router-dom';
 
 const CarbonScorePage = () => {
   const chartRef = useRef(null);
@@ -19,19 +20,42 @@ const CarbonScorePage = () => {
     error: null
   });
 
-  // Fetch carbon data from API or localStorage
+  // Fetch carbon data from API or sessionStorage
   useEffect(() => {
     const fetchCarbonData = async () => {
       try {
         setCarbonData(prev => ({ ...prev, loading: true, error: null }));
         
-        // Check if we have PDF analysis data in localStorage
-        const pdfDataString = localStorage.getItem('pdf_carbon_data');
+        // Check if we have PDF analysis data in sessionStorage
+        const pdfDataString = sessionStorage.getItem('pdf_carbon_data');
         const pdfData = pdfDataString ? JSON.parse(pdfDataString) : null;
         
         // If we have PDF data, use it as the primary source
         if (pdfData && pdfData.footprint) {
           const footprint = pdfData.footprint;
+          
+          // Check if this is an unrelated file (all zeros)
+          const isUnrelatedFile = footprint.total === 0;
+          
+          // For unrelated files, set score to 0 (display as "000")
+          if (isUnrelatedFile) {
+            const newData = {
+              score: 0,
+              breakdown: {
+                energy: 0,
+                waste: 0,
+                material: 0,
+                water: 0,
+                other: 0
+              },
+              pdfData: pdfData,
+              loading: false,
+              error: null,
+              isUnrelatedFile: true
+            };
+            setCarbonData(newData);
+            return;
+          }
           
           // Calculate a score based on the footprint (lower is better)
           const maxFootprint = 1000; // Example threshold
@@ -202,175 +226,155 @@ const CarbonScorePage = () => {
     };
   }, [carbonData.breakdown]);
 
-  if (carbonData.loading) {
-    return (
-      <div className="p-6">
-        <h1 className="text-3xl font-bold text-gray-900 mb-6">Carbon Score</h1>
-        <div className="flex items-center justify-center h-64">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600"></div>
-        </div>
-      </div>
-    );
-  }
-
-  if (carbonData.error) {
-    return (
-      <div className="p-6">
-        <h1 className="text-3xl font-bold text-gray-900 mb-6">Carbon Score</h1>
-        <div className="bg-red-50 border border-red-200 rounded-md p-4">
-          <p className="text-red-600">{carbonData.error}</p>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="p-6">
+      {/* No custom cursor here (dark cursor removed) */}
       <h1 className="text-3xl font-bold text-gray-900 mb-6">Carbon Score</h1>
       
-      {carbonData.pdfData && (
-        <div className="bg-blue-50 border border-blue-200 rounded-md p-4 mb-6">
-          <h2 className="text-xl font-semibold text-gray-900 mb-2">
-            PDF Analysis Results
-            <span className="text-sm font-normal text-gray-500 ml-2">
-              (Analyzed on {new Date(carbonData.pdfData.timestamp).toLocaleString()})
-            </span>
-          </h2>
+      {carbonData.loading ? (
+        <div className="flex justify-center items-center h-64">
+          <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-green-500"></div>
+        </div>
+      ) : carbonData.error ? (
+        <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative" role="alert">
+          <strong className="font-bold">Error!</strong>
+          <span className="block sm:inline"> {carbonData.error}</span>
+        </div>
+      ) : carbonData.isUnrelatedFile ? (
+          <div className="text-center p-6">
+            <div className="text-6xl font-bold text-red-500 mb-4">000</div>
+            <p className="text-xl text-gray-700 mb-2">Zero Environmental Impact</p>
+            <p className="text-gray-500">The uploaded file is unrelated to machine specifications and has no environmental impact.</p>
+          </div>
+      ) : (
+        <>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="lg:col-span-1">
+              <div className="bg-white rounded-lg shadow p-6">
+                <h2 className="text-xl font-semibold text-gray-800 mb-4">Your Carbon Score</h2>
+                <div className="flex justify-center">
+                  <div className="text-6xl font-bold text-green-600">
+                    {carbonData.score}
+                  </div>
+                  <div className="text-xl font-medium text-gray-500 self-start mt-2">/100</div>
+                </div>
+                <div className="mt-4 text-center text-gray-600">
+                  {carbonData.score >= 80 ? 'Excellent' : 
+                   carbonData.score >= 60 ? 'Good' : 'Needs Improvement'} environmental impact
+                </div>
+                
+                {carbonData.pdfData ? (
+                  <div className="mt-6 bg-blue-50 p-3 rounded-md">
+                    <div className="text-sm text-blue-800">
+                      Based on your uploaded PDF data
+                    </div>
+                    <div className="mt-2 text-xs text-blue-600">
+                      Analyzed on {new Date(carbonData.pdfData.timestamp).toLocaleDateString()}
+                    </div>
+                  </div>
+                ) : (
+                  <div className="mt-6 bg-gray-50 p-3 rounded-md">
+                    <div className="text-sm text-gray-700">
+                      Using API data (no PDF analysis found)
+                    </div>
+                  </div>
+                )}
+                
+                <div className="mt-6">
+                  <Link 
+                    to="/what-if-simulator" 
+                    className="w-full block text-center bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded transition duration-150 ease-in-out"
+                  >
+                    Try What-If Simulator
+                  </Link>
+                </div>
+              </div>
+            </div>
+            
+            <div className="lg:col-span-2">
+              <div className="bg-white rounded-lg shadow p-6">
+                <h2 className="text-xl font-semibold text-gray-800 mb-4">Carbon Footprint Breakdown</h2>
+                <div className="h-64">
+                  <canvas ref={chartRef}></canvas>
+                </div>
+                
+                <div className="mt-6 grid grid-cols-2 md:grid-cols-5 gap-3">
+                  {Object.entries(carbonData.breakdown).map(([key, value]) => (
+                    <div key={key} className="bg-gray-50 p-3 rounded-md">
+                      <div className="text-sm font-medium text-gray-500 capitalize">{key}</div>
+                      <div className="text-lg font-bold text-gray-800">{value}%</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-            <div>
-              <h3 className="text-md font-medium text-gray-800 mb-2">Machine Specifications:</h3>
-              <div className="bg-white p-3 rounded-md border border-gray-200">
-                <ul className="divide-y divide-gray-100">
-                  {Object.entries(carbonData.pdfData.specifications).map(([key, value]) => (
-                    <li key={key} className="py-2 flex justify-between">
-                      <span className="text-gray-600 capitalize">{key.replace('_', ' ')}:</span>
-                      <span className="font-medium">{value} {key.includes('power') ? 'kW' : key.includes('weight') ? 'kg' : key.includes('hours') ? 'hrs' : ''}</span>
-                    </li>
-                  ))}
-                </ul>
+          {/* Improvement Suggestions */}
+          {carbonData.pdfData && (
+            <div className="mt-6">
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Improvement Opportunities</h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div className="bg-white p-4 rounded-lg shadow border-l-4 border-green-500">
+                  <h4 className="font-medium text-gray-900">Energy Efficiency</h4>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Consider upgrading to more energy-efficient equipment to reduce power consumption.
+                    {carbonData.pdfData.footprint.energy > 100 ? ' High priority - current energy usage is significant.' : ''}
+                  </p>
+                </div>
+                
+                <div className="bg-white p-4 rounded-lg shadow border-l-4 border-blue-500">
+                  <h4 className="font-medium text-gray-900">Operational Optimization</h4>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Reduce runtime hours through better scheduling and automation to minimize carbon footprint.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-4 rounded-lg shadow border-l-4 border-yellow-500">
+                  <h4 className="font-medium text-gray-900">Water Conservation</h4>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Implement water recycling systems to reduce water consumption and associated carbon emissions.
+                    {carbonData.pdfData.footprint.water > 50 ? ' Consider as a priority area for improvement.' : ''}
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
+          
+          {/* Additional metrics below the chart */}
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="card-elevated p-6">
+              <h4 className="text-lg font-semibold text-gray-900 mb-2">Energy Efficiency</h4>
+              <div className="flex items-center">
+                <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
+                  <div className="bg-green-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.energy) : 90}%`}}></div>
+                </div>
+                <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.energy) : 90}%</span>
               </div>
             </div>
             
-            <div>
-              <h3 className="text-md font-medium text-gray-800 mb-2">Carbon Footprint Details:</h3>
-              <div className="bg-white p-3 rounded-md border border-gray-200">
-                <ul className="divide-y divide-gray-100">
-                  {Object.entries(carbonData.pdfData.footprint).filter(([key]) => key !== 'total').map(([key, value]) => (
-                    <li key={key} className="py-2 flex justify-between">
-                      <span className="text-gray-600 capitalize">{key}:</span>
-                      <span className="font-medium">{parseFloat(value).toFixed(2)} kg CO₂e</span>
-                    </li>
-                  ))}
-                  <li className="py-2 flex justify-between font-bold">
-                    <span>Total:</span>
-                    <span>{parseFloat(carbonData.pdfData.footprint.total).toFixed(2)} kg CO₂e</span>
-                  </li>
-                </ul>
+            <div className="card-elevated p-6">
+              <h4 className="text-lg font-semibold text-gray-900 mb-2">Waste Reduction</h4>
+              <div className="flex items-center">
+                <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
+                  <div className="bg-blue-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.waste) : 85}%`}}></div>
+                </div>
+                <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.waste) : 85}%</span>
+              </div>
+            </div>
+            
+            <div className="card-elevated p-6">
+              <h4 className="text-lg font-semibold text-gray-900 mb-2">Material Efficiency</h4>
+              <div className="flex items-center">
+                <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
+                  <div className="bg-yellow-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - (carbonData.breakdown.material || 0)) : 75}%`}}></div>
+                </div>
+                <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - (carbonData.breakdown.material || 0)) : 75}%</span>
               </div>
             </div>
           </div>
-        </div>
+        </>
       )}
-      
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white p-6 rounded-lg shadow">
-          <h3 className="text-xl font-semibold text-gray-900 mb-4">Current Score</h3>
-          <div className="text-center">
-            <div className="text-6xl font-bold text-green-600 mb-2">{carbonData.score}%</div>
-            <p className="text-gray-600">
-              {carbonData.score >= 80 ? 'Excellent' : 
-               carbonData.score >= 60 ? 'Good' : 'Needs Improvement'} environmental impact
-            </p>
-            
-            {carbonData.pdfData && (
-              <div className="mt-4 text-sm text-gray-500">
-                <p>Based on analysis of uploaded machine specifications</p>
-                <button 
-                  onClick={() => {
-                    localStorage.removeItem('pdf_carbon_data');
-                    window.location.reload();
-                  }}
-                  className="text-blue-600 underline mt-2"
-                >
-                  Clear PDF data and use default metrics
-                </button>
-              </div>
-            )}
-          </div>
-        </div>
-        
-        <div className="bg-white p-6 rounded-lg shadow">
-          <h3 className="text-xl font-semibold text-gray-900 mb-4">Environmental Impact Breakdown</h3>
-          <div className="relative h-80">
-            <canvas ref={chartRef}></canvas>
-          </div>
-        </div>
-      </div>
-      
-      {/* Improvement Suggestions */}
-      {carbonData.pdfData && (
-        <div className="mt-6">
-          <h3 className="text-xl font-semibold text-gray-900 mb-4">Improvement Opportunities</h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="bg-white p-4 rounded-lg shadow border-l-4 border-green-500">
-              <h4 className="font-medium text-gray-900">Energy Efficiency</h4>
-              <p className="text-sm text-gray-600 mt-1">
-                Consider upgrading to more energy-efficient equipment to reduce power consumption.
-                {carbonData.pdfData.footprint.energy > 100 ? ' High priority - current energy usage is significant.' : ''}
-              </p>
-            </div>
-            
-            <div className="bg-white p-4 rounded-lg shadow border-l-4 border-blue-500">
-              <h4 className="font-medium text-gray-900">Operational Optimization</h4>
-              <p className="text-sm text-gray-600 mt-1">
-                Reduce runtime hours through better scheduling and automation to minimize carbon footprint.
-              </p>
-            </div>
-            
-            <div className="bg-white p-4 rounded-lg shadow border-l-4 border-yellow-500">
-              <h4 className="font-medium text-gray-900">Water Conservation</h4>
-              <p className="text-sm text-gray-600 mt-1">
-                Implement water recycling systems to reduce water consumption and associated carbon emissions.
-                {carbonData.pdfData.footprint.water > 50 ? ' Consider as a priority area for improvement.' : ''}
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
-      
-      {/* Additional metrics below the chart */}
-      <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="bg-white p-6 rounded-lg shadow">
-          <h4 className="text-lg font-semibold text-gray-900 mb-2">Energy Efficiency</h4>
-          <div className="flex items-center">
-            <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
-              <div className="bg-green-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.energy) : 90}%`}}></div>
-            </div>
-            <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.energy) : 90}%</span>
-          </div>
-        </div>
-        
-        <div className="bg-white p-6 rounded-lg shadow">
-          <h4 className="text-lg font-semibold text-gray-900 mb-2">Waste Reduction</h4>
-          <div className="flex items-center">
-            <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
-              <div className="bg-blue-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.waste) : 85}%`}}></div>
-            </div>
-            <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - carbonData.breakdown.waste) : 85}%</span>
-          </div>
-        </div>
-        
-        <div className="bg-white p-6 rounded-lg shadow">
-          <h4 className="text-lg font-semibold text-gray-900 mb-2">Material Efficiency</h4>
-          <div className="flex items-center">
-            <div className="w-full bg-gray-200 rounded-full h-2 mr-3">
-              <div className="bg-yellow-500 h-2 rounded-full" style={{width: `${carbonData.pdfData ? Math.min(100, 100 - (carbonData.breakdown.material || 0)) : 75}%`}}></div>
-            </div>
-            <span className="text-sm font-medium text-gray-700">{carbonData.pdfData ? Math.min(100, 100 - (carbonData.breakdown.material || 0)) : 75}%</span>
-          </div>
-        </div>
-      </div>
     </div>
   );
 };

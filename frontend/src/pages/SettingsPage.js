@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import toast, { Toaster } from 'react-hot-toast';
 
 const SettingsPage = () => {
   const [settings, setSettings] = useState({
@@ -8,16 +9,46 @@ const SettingsPage = () => {
     language: 'en'
   });
 
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem('app_settings');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        setSettings(parsed);
+        if (parsed.darkMode) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      }
+    } catch (e) {
+      // ignore parse errors
+    }
+  }, []);
+
+  useEffect(() => {
+    if (settings.darkMode) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  }, [settings.darkMode]);
+
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
-    setSettings({
+    const nextSettings = {
       ...settings,
       [name]: type === 'checkbox' ? checked : value
-    });
+    };
+    setSettings(nextSettings);
+    try {
+      localStorage.setItem('app_settings', JSON.stringify(nextSettings));
+    } catch (_) {}
   };
 
   return (
     <div className="p-6">
+      <Toaster position="top-right" />
       <h1 className="text-3xl font-bold text-gray-900 mb-6">Settings</h1>
       <div className="max-w-2xl">
         <div className="bg-white p-6 rounded-lg shadow">
@@ -78,7 +109,13 @@ const SettingsPage = () => {
             </div>
           </div>
           <div className="mt-6">
-            <button className="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">
+            <button
+              onClick={() => {
+                localStorage.setItem('app_settings', JSON.stringify(settings));
+                toast.success('Settings saved');
+              }}
+              className="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700"
+            >
               Save Settings
             </button>
           </div>

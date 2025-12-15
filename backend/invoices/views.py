@@ -52,6 +52,16 @@ class InvoiceUploadView(APIView):
             processor = InvoiceProcessor()
             result = processor.process_invoice(invoice.file.path)
             
+            # Check if document is invalid/unrelated
+            if result['processing_status'] == 'invalid':
+                invoice.status = 'invalid'
+                invoice.processing_errors = result.get('error', 'Document does not contain relevant data')
+                invoice.total_carbon_footprint_kg = 0
+                invoice.total_water_footprint_l = 0
+                invoice.total_energy_footprint_kwh = 0
+                invoice.save()
+                return
+            
             if result['processing_status'] == 'success':
                 # Update invoice with extracted data
                 metadata = result['metadata']

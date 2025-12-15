@@ -7,70 +7,25 @@ import AISuggestionsPage from './pages/AISuggestionsPage';
 import WhatIfSimulatorPage from './pages/WhatIfSimulatorPage';
 import SettingsPage from './pages/SettingsPage';
 import ApiTest from './components/ApiTest';
-// Removed LoginPage and SignupPage imports as they're no longer needed
-
-// Simple wrapper component that always allows access
-const DirectAccessRoute = ({ children }) => {
-  return children;
-};
+import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
+import ProtectedRoute from './components/ProtectedRoute';
 
 function App() {
   return (
     <div className="App">
       <Routes>
-        {/* All routes are now directly accessible without login */}
-        <Route path="/" element={
-          <DirectAccessRoute>
-            <Layout>
-              <DashboardPage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/dashboard" element={
-          <DirectAccessRoute>
-            <Layout>
-              <DashboardPage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/carbon-score" element={
-          <DirectAccessRoute>
-            <Layout>
-              <CarbonScorePage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/ai-suggestions" element={
-          <DirectAccessRoute>
-            <Layout>
-              <AISuggestionsPage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/what-if" element={
-          <DirectAccessRoute>
-            <Layout>
-              <WhatIfSimulatorPage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/settings" element={
-          <DirectAccessRoute>
-            <Layout>
-              <SettingsPage />
-            </Layout>
-          </DirectAccessRoute>
-        } />
-        
-        <Route path="/api-test" element={<ApiTest />} />
-
-        {/* Catch all route - redirect to dashboard */}
-        <Route path="*" element={<Navigate to="/" />} />
+        <Route path="/" element={<Layout><DashboardPage /></Layout>} />
+        <Route path="/dashboard" element={<Layout><ProtectedRoute><DashboardPage /></ProtectedRoute></Layout>} />
+        <Route path="/carbon-score" element={<Layout><CarbonScorePage /></Layout>} />
+        <Route path="/ai-suggestions" element={<Layout><AISuggestionsPage /></Layout>} />
+        <Route path="/what-if" element={<Layout><ProtectedRoute><WhatIfSimulatorPage /></ProtectedRoute></Layout>} />
+        <Route path="/what-if-simulator" element={<Layout><WhatIfSimulatorPage /></Layout>} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/signup" element={<SignupPage />} />
+        <Route path="/settings" element={<Layout><SettingsPage /></Layout>} />
+        <Route path="/api-test" element={<Layout><ApiTest /></Layout>} />
+        <Route path="*" element={<Navigate to="/dashboard" />} />
       </Routes>
     </div>
   );

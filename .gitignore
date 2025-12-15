@@ -24,6 +24,7 @@ backend/static/
 # Virtual environments
 venv/
 backend/venv/
+backend/.venv/
 .env/
 
 # Node / React
